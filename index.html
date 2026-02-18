@@ -1,0 +1,6640 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ramadhan 1447H — Palembang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* ════════════════════════════════════════
+   RAMADHAN 1447H — PALEMBANG
+   Full Width · No Empty Space · Clean
+   ════════════════════════════════════════ */
+      :root {
+        --cream: #fdf6ee;
+        --cream2: #faf0e4;
+        --peach: #f7d9c4;
+        --peach2: #f2c4a0;
+        --terra: #c9705a;
+        --terra-l: #e08a72;
+        --terra-d: #a85a44;
+        --sand: #e8d5b7;
+        --sand2: #d4bc98;
+        --coral: #f4a982;
+        --gold: #d4a853;
+        --gold-l: #e8c47a;
+        --gold-d: #b8890d;
+        --text: #3d2b1f;
+        --text-m: #6b4c3b;
+        --text-l: #9b7b6b;
+        --text-muted: #b8967a;
+        --white: #ffffff;
+        --sh-sm: 0 2px 12px rgba(180, 120, 80, 0.1);
+        --sh-md: 0 4px 24px rgba(180, 120, 80, 0.14);
+        --sh-lg: 0 8px 40px rgba(180, 120, 80, 0.18);
+        --r: 18px;
+        --r2: 12px;
+        --r3: 24px;
+        --nav-h: 64px;
+        --ease: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+        background: var(--cream);
+        color: var(--text);
+        overflow-x: hidden;
+        min-height: 100vh;
+      }
+      ::-webkit-scrollbar {
+        width: 5px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--cream2);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--sand2);
+        border-radius: 99px;
+      }
+
+      /* ── NAVBAR ── */
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: var(--nav-h);
+        z-index: 100;
+        background: rgba(253, 246, 238, 0.97);
+        backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--peach);
+        box-shadow: var(--sh-sm);
+      }
+      .navbar-inner {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+        gap: 12px;
+      }
+      .hamburger {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        width: 38px;
+        height: 38px;
+        padding: 6px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        border-radius: var(--r2);
+        flex-shrink: 0;
+        transition: background var(--ease);
+      }
+      .hamburger:hover {
+        background: var(--peach);
+      }
+      .hamburger span {
+        display: block;
+        width: 100%;
+        height: 2px;
+        background: var(--terra);
+        border-radius: 2px;
+      }
+      .navbar-brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+        flex-shrink: 0;
+      }
+      .brand-moon {
+        font-size: 20px;
+      }
+      .brand-name {
+        font-family: "Playfair Display", serif;
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--terra);
+      }
+      .brand-name em {
+        font-style: italic;
+        color: var(--gold);
+      }
+      .brand-loc {
+        font-size: 10px;
+        color: var(--text-muted);
+        font-weight: 500;
+      }
+      .desktop-nav {
+        display: none;
+        align-items: center;
+        gap: 2px;
+        margin-left: 12px;
+        flex: 1;
+      }
+      @media (min-width: 1000px) {
+        .desktop-nav {
+          display: flex;
+        }
+        .hamburger {
+          display: none;
+        }
+      }
+      .desktop-nav .nav-item {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--text-m);
+        text-decoration: none;
+        padding: 7px 12px;
+        border-radius: var(--r2);
+        transition: all var(--ease);
+        position: relative;
+        white-space: nowrap;
+      }
+      .desktop-nav .nav-item::after {
+        content: "";
+        position: absolute;
+        bottom: 3px;
+        left: 12px;
+        right: 12px;
+        height: 2px;
+        background: var(--terra);
+        border-radius: 2px;
+        transform: scaleX(0);
+        transition: transform var(--ease);
+      }
+      .desktop-nav .nav-item:hover {
+        color: var(--terra);
+      }
+      .desktop-nav .nav-item:hover::after,
+      .desktop-nav .nav-item.active::after {
+        transform: scaleX(1);
+      }
+      .desktop-nav .nav-item.active {
+        color: var(--terra);
+        background: var(--peach);
+      }
+      .navbar-meta {
+        margin-left: auto;
+        text-align: right;
+        flex-shrink: 0;
+      }
+      .nav-loc {
+        font-size: 11px;
+        color: var(--terra);
+        font-weight: 600;
+      }
+      .nav-date {
+        font-size: 11px;
+        color: var(--text-muted);
+      }
+
+      /* ── SIDEBAR ── */
+      .sidebar-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 198;
+        background: rgba(61, 43, 31, 0.4);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s;
+      }
+      .sidebar-overlay.active {
+        opacity: 1;
+        pointer-events: all;
+      }
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 280px;
+        background: var(--white);
+        z-index: 199;
+        transform: translateX(-100%);
+        transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: var(--sh-lg);
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+      }
+      .sidebar.open {
+        transform: translateX(0);
+      }
+      .sidebar-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 18px 16px 14px;
+        border-bottom: 1px solid var(--peach);
+        flex-shrink: 0;
+      }
+      .sidebar-brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .sidebar-close {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: var(--peach);
+        border: none;
+        color: var(--terra);
+        cursor: pointer;
+        font-size: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background var(--ease);
+      }
+      .sidebar-close:hover {
+        background: var(--peach2);
+      }
+      .sidebar-nav {
+        display: flex;
+        flex-direction: column;
+        padding: 10px 10px;
+        gap: 2px;
+        flex: 1;
+      }
+      .sidebar-nav .nav-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 11px 12px;
+        border-radius: var(--r2);
+        text-decoration: none;
+        font-size: 13.5px;
+        font-weight: 500;
+        color: var(--text-m);
+        transition: all var(--ease);
+      }
+      .sidebar-nav .nav-item i {
+        font-style: normal;
+        font-size: 16px;
+      }
+      .sidebar-nav .nav-item:hover {
+        background: var(--cream);
+        color: var(--terra);
+      }
+      .sidebar-nav .nav-item.active {
+        background: var(--peach);
+        color: var(--terra);
+        font-weight: 600;
+      }
+      .sidebar-footer {
+        padding: 12px 16px;
+        font-size: 11px;
+        color: var(--text-muted);
+        border-top: 1px solid var(--peach);
+        flex-shrink: 0;
+      }
+
+      /* ── MAIN ── */
+      .main-content {
+        padding-top: var(--nav-h);
+        min-height: 100vh;
+        width: 100%;
+      }
+      .section {
+        display: none;
+        animation: fadeUp 0.38s ease;
+        width: 100%;
+      }
+      .section.active {
+        display: block;
+      }
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(18px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .container {
+        width: 100%;
+        padding: 24px 20px 60px;
+        max-width: 100%;
+      }
+      @media (min-width: 1400px) {
+        .container {
+          max-width: 1320px;
+          margin: 0 auto;
+        }
+      }
+
+      /* ── HEROES ── */
+      .hero-banner {
+        background: linear-gradient(
+          135deg,
+          var(--terra) 0%,
+          var(--terra-d) 100%
+        );
+        padding: 52px 24px 44px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+      }
+      .hero-banner::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      }
+      .hero-eyebrow {
+        font-size: 13px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.75);
+        font-weight: 600;
+        margin-bottom: 6px;
+        position: relative;
+      }
+      .hero-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(38px, 8vw, 64px);
+        font-weight: 700;
+        color: var(--white);
+        line-height: 1.1;
+        position: relative;
+      }
+      .hero-title em {
+        font-style: italic;
+        color: var(--gold-l);
+      }
+      .hero-caption {
+        font-size: 14px;
+        color: rgba(255, 255, 255, 0.8);
+        margin-top: 10px;
+        position: relative;
+      }
+      .hero-deco {
+        position: absolute;
+        font-size: 60px;
+        color: rgba(255, 255, 255, 0.1);
+        top: 10px;
+        left: 16px;
+      }
+      .hero-deco.right {
+        left: auto;
+        right: 16px;
+      }
+      .page-hero {
+        padding: 44px 24px 36px;
+        text-align: center;
+        width: 100%;
+      }
+      .page-hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(26px, 5vw, 40px);
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 6px;
+      }
+      .page-hero p {
+        font-size: 14px;
+        color: var(--text-l);
+      }
+      .page-hero .hero-source {
+        font-size: 11px;
+        color: var(--text-muted);
+        margin-top: 4px;
+      }
+      .h-terracotta {
+        background: linear-gradient(135deg, #f5e8e2 0%, #eeddd6 100%);
+      }
+      .h-gold {
+        background: linear-gradient(135deg, #fdf3de 0%, #f8e8c4 100%);
+      }
+      .h-peach {
+        background: linear-gradient(135deg, #fdeee5 0%, #fae0cc 100%);
+      }
+      .h-cream {
+        background: var(--cream2);
+      }
+      .h-terracotta h1,
+      .h-terracotta p {
+        color: var(--terra-d);
+      }
+      .h-gold h1,
+      .h-gold p {
+        color: var(--gold-d);
+      }
+      .h-peach h1,
+      .h-peach p {
+        color: #b55a38;
+      }
+
+      /* ── CARDS ── */
+      .card {
+        background: var(--white);
+        border-radius: var(--r);
+        padding: 22px;
+        box-shadow: var(--sh-sm);
+        border: 1px solid rgba(228, 195, 160, 0.3);
+        margin-bottom: 16px;
+      }
+
+      /* ── HOME HERO GRID ── */
+      .home-hero-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-bottom: 14px;
+      }
+      @media (max-width: 640px) {
+        .home-hero-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .card-dark-glass {
+        background: linear-gradient(
+          135deg,
+          var(--terra) 0%,
+          var(--terra-d) 100%
+        );
+        border: none;
+        color: var(--white);
+      }
+      .cdg-top {
+        margin-bottom: 12px;
+      }
+      .cdg-label {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.8px;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.75);
+        margin-bottom: 4px;
+      }
+      .cdg-time {
+        font-size: 13px;
+        color: rgba(255, 255, 255, 0.9);
+      }
+      .cdg-countdown {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 12px;
+      }
+      .cdg-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .cdg-num {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(32px, 7vw, 52px);
+        font-weight: 700;
+        color: var(--white);
+        background: rgba(255, 255, 255, 0.18);
+        border-radius: 10px;
+        padding: 4px 10px;
+        min-width: 58px;
+        text-align: center;
+        line-height: 1;
+      }
+      .cdg-unit {
+        font-size: 10px;
+        color: rgba(255, 255, 255, 0.65);
+        font-weight: 600;
+        margin-top: 4px;
+      }
+      .cdg-sep {
+        font-size: 28px;
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.5);
+        margin-bottom: 14px;
+      }
+      .cdg-bottom {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.7);
+      }
+      .card-hari {
+        background: linear-gradient(135deg, var(--gold-l) 0%, var(--gold) 100%);
+        border: none;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 24px 16px;
+      }
+      .hari-top {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.8px;
+        text-transform: uppercase;
+        color: rgba(61, 43, 31, 0.7);
+        margin-bottom: 4px;
+      }
+      .hari-num {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(56px, 14vw, 88px);
+        font-weight: 700;
+        color: var(--text);
+        line-height: 1;
+      }
+      .hari-caption {
+        font-size: 12px;
+        color: rgba(61, 43, 31, 0.7);
+        margin-top: 4px;
+      }
+      .hari-bar-wrap {
+        width: 100%;
+        height: 6px;
+        background: rgba(255, 255, 255, 0.4);
+        border-radius: 99px;
+        margin: 12px 0 6px;
+        overflow: hidden;
+      }
+      .hari-bar-fill {
+        height: 100%;
+        background: rgba(61, 43, 31, 0.4);
+        border-radius: 99px;
+        transition: width 1s ease;
+      }
+      .hari-sisa {
+        font-size: 11px;
+        color: rgba(61, 43, 31, 0.6);
+        font-weight: 500;
+      }
+
+      /* ── SHOLAT STRIP ── */
+      .sholat-strip {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+      @media (max-width: 480px) {
+        .sholat-strip {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      .ss-item {
+        background: var(--white);
+        border-radius: var(--r2);
+        padding: 12px 8px;
+        text-align: center;
+        box-shadow: var(--sh-sm);
+        border: 2px solid transparent;
+        transition: all var(--ease);
+      }
+      .ss-item.next {
+        border-color: var(--terra-l);
+        background: var(--peach);
+      }
+      .ss-name {
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--text-l);
+        margin-bottom: 4px;
+      }
+      .ss-time {
+        font-family: "Playfair Display", serif;
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--terra);
+      }
+      .ss-item.next .ss-name {
+        color: var(--terra-d);
+      }
+      .ss-next-badge {
+        font-size: 9px;
+        font-weight: 700;
+        text-transform: uppercase;
+        background: var(--terra);
+        color: white;
+        padding: 2px 6px;
+        border-radius: 99px;
+        margin-top: 4px;
+        display: inline-block;
+      }
+
+      /* ── QUOTE ── */
+      .card-quote {
+        background: var(--cream2);
+        border: 1px solid var(--sand);
+        text-align: center;
+      }
+      .quote-ornament {
+        font-family: "Playfair Display", serif;
+        font-size: 64px;
+        color: var(--sand2);
+        line-height: 0.4;
+        display: block;
+        margin-bottom: 14px;
+      }
+      .quote-text {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(15px, 3.5vw, 19px);
+        font-style: italic;
+        color: var(--text);
+        line-height: 1.75;
+        margin-bottom: 8px;
+      }
+      .quote-src {
+        font-size: 12px;
+        color: var(--text-muted);
+        font-weight: 600;
+        margin-bottom: 14px;
+      }
+
+      /* ── SEC TITLE ── */
+      .sec-title {
+        font-family: "Playfair Display", serif;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--text);
+        margin: 24px 0 12px;
+      }
+
+      /* ── PROGRESS GRID ── */
+      .prog-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      @media (max-width: 700px) {
+        .prog-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      .prog-card {
+        background: var(--white);
+        border-radius: var(--r);
+        padding: 16px 12px;
+        text-align: center;
+        box-shadow: var(--sh-sm);
+        border: 1px solid rgba(228, 195, 160, 0.3);
+        cursor: pointer;
+        transition: all var(--ease);
+      }
+      .prog-card:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--sh-md);
+      }
+      .prog-icon-wrap {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        margin: 0 auto 8px;
+      }
+      .tc-bg {
+        background: rgba(201, 112, 90, 0.15);
+      }
+      .gold-bg {
+        background: rgba(212, 168, 83, 0.15);
+      }
+      .peach-bg {
+        background: rgba(244, 169, 130, 0.2);
+      }
+      .sand-bg {
+        background: rgba(232, 213, 183, 0.5);
+      }
+      .prog-label {
+        font-size: 11px;
+        color: var(--text-muted);
+        font-weight: 500;
+        margin-bottom: 4px;
+      }
+      .prog-val {
+        font-family: "Playfair Display", serif;
+        font-size: 22px;
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 8px;
+      }
+      .prog-bar {
+        height: 5px;
+        background: var(--peach);
+        border-radius: 99px;
+        overflow: hidden;
+      }
+      .prog-fill {
+        height: 100%;
+        background: linear-gradient(90deg, var(--coral), var(--terra));
+        border-radius: 99px;
+        transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* ── HOME BOTTOM ── */
+      .home-cards-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        margin-bottom: 14px;
+      }
+      @media (max-width: 640px) {
+        .home-cards-row {
+          grid-template-columns: 1fr;
+        }
+      }
+      .card-tip {
+        background: linear-gradient(
+          135deg,
+          var(--peach) 0%,
+          var(--peach2) 100%
+        );
+        border: none;
+      }
+      .card-niat {
+        background: linear-gradient(135deg, #fdf8ef 0%, #f9f0d8 100%);
+        border: 1px solid var(--sand);
+      }
+      .tip-badge {
+        display: inline-block;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        text-transform: uppercase;
+        color: var(--terra);
+        background: rgba(255, 255, 255, 0.65);
+        padding: 4px 10px;
+        border-radius: 99px;
+        margin-bottom: 10px;
+      }
+      .tip-text {
+        font-size: 14px;
+        color: var(--text);
+        line-height: 1.75;
+      }
+      .niat-ar {
+        font-size: clamp(15px, 3vw, 19px);
+        text-align: right;
+        direction: rtl;
+        line-height: 2.2;
+        color: var(--text);
+        margin-bottom: 8px;
+      }
+      .niat-latin {
+        font-size: 12px;
+        font-style: italic;
+        color: var(--text-l);
+        line-height: 1.7;
+      }
+
+      /* ── JADWAL SHOLAT ── */
+      .next-sholat-big {
+        background: linear-gradient(
+          135deg,
+          var(--terra) 0%,
+          var(--terra-d) 100%
+        );
+        border: none;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 14px;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .nsb-lbl {
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        color: rgba(255, 255, 255, 0.7);
+        margin-bottom: 4px;
+      }
+      .nsb-name {
+        font-family: "Playfair Display", serif;
+        font-size: 32px;
+        font-weight: 700;
+        color: white;
+        margin-bottom: 6px;
+      }
+      .nsb-cd {
+        font-family: "Playfair Display", serif;
+        font-size: 24px;
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.9);
+      }
+      .nsb-unit {
+        font-size: 13px;
+        margin-left: 6px;
+        color: rgba(255, 255, 255, 0.7);
+        font-style: normal;
+      }
+      .nsb-waktu {
+        font-family: "Playfair Display", serif;
+        font-size: 42px;
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.95);
+      }
+      .nsb-kota {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.6);
+        text-align: right;
+      }
+      .sholat-cards {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      @media (max-width: 700px) {
+        .sholat-cards {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      @media (max-width: 400px) {
+        .sholat-cards {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      .sc-sholat {
+        background: var(--white);
+        border-radius: var(--r);
+        padding: 16px 10px;
+        text-align: center;
+        box-shadow: var(--sh-sm);
+        border: 2px solid transparent;
+        transition: all var(--ease);
+      }
+      .sc-sholat.next-s {
+        background: var(--peach);
+        border-color: var(--terra-l);
+      }
+      .sc-sholat-icon {
+        font-size: 22px;
+        margin-bottom: 6px;
+      }
+      .sc-sholat-name {
+        font-size: 12px;
+        font-weight: 700;
+        color: var(--text-m);
+        margin-bottom: 4px;
+      }
+      .sc-sholat-time {
+        font-family: "Playfair Display", serif;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--terra);
+      }
+      .hari-picker-card {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .hpc-title {
+        font-weight: 700;
+        font-size: 15px;
+        color: var(--text);
+        margin-bottom: 3px;
+      }
+      .hpc-sub {
+        font-size: 12px;
+        color: var(--text-muted);
+      }
+      .table-scroll {
+        overflow-x: auto;
+        margin-bottom: 16px;
+        border-radius: var(--r);
+        box-shadow: var(--sh-sm);
+      }
+      .imsakiyah-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--white);
+        border-radius: var(--r);
+        overflow: hidden;
+        font-size: 13px;
+        white-space: nowrap;
+      }
+      .imsakiyah-table th {
+        background: var(--terra);
+        color: white;
+        padding: 12px 10px;
+        font-weight: 600;
+        text-align: center;
+        font-size: 12px;
+      }
+      .imsakiyah-table td {
+        padding: 10px 10px;
+        text-align: center;
+        border-bottom: 1px solid var(--cream2);
+        color: var(--text-m);
+      }
+      .imsakiyah-table tr:hover td {
+        background: var(--cream);
+      }
+      .imsakiyah-table tr.today-row td {
+        background: var(--peach);
+        font-weight: 600;
+        color: var(--terra-d);
+      }
+      .imsakiyah-table tr.jumat-row td {
+        color: var(--terra);
+        font-weight: 500;
+      }
+      .imsakiyah-table .maghrib-col {
+        color: var(--terra);
+        font-weight: 700;
+      }
+
+      /* ── TILAWAH ── */
+      .player-card {
+        background: linear-gradient(
+          160deg,
+          #2d1a10 0%,
+          #3d2415 60%,
+          #1a0f08 100%
+        );
+        border-radius: var(--r3);
+        padding: 24px;
+        margin-bottom: 20px;
+        box-shadow: 0 12px 50px rgba(61, 36, 21, 0.55);
+        border: 1px solid rgba(212, 168, 83, 0.2);
+        position: relative;
+        overflow: hidden;
+      }
+      .player-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+            ellipse at 30% 0%,
+            rgba(212, 168, 83, 0.08) 0%,
+            transparent 70%
+          ),
+          radial-gradient(
+            ellipse at 80% 100%,
+            rgba(201, 112, 90, 0.08) 0%,
+            transparent 60%
+          );
+        pointer-events: none;
+      }
+      .player-top {
+        margin-bottom: 20px;
+      }
+      .qari-label {
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: rgba(255, 255, 255, 0.45);
+        margin-bottom: 10px;
+      }
+      .qari-list {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .qari-btn {
+        padding: 7px 14px;
+        border-radius: 99px;
+        border: 1.5px solid rgba(212, 168, 83, 0.3);
+        background: rgba(255, 255, 255, 0.05);
+        font-family: "Poppins", sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        color: rgba(255, 255, 255, 0.65);
+        cursor: pointer;
+        transition: all var(--ease);
+      }
+      .qari-btn:hover {
+        border-color: var(--gold-l);
+        color: var(--gold-l);
+      }
+      .qari-btn.active {
+        background: rgba(212, 168, 83, 0.25);
+        border-color: var(--gold);
+        color: var(--gold);
+      }
+      .now-playing {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        margin-bottom: 20px;
+      }
+      .np-surah-art {
+        width: 70px;
+        height: 70px;
+        border-radius: 16px;
+        background: linear-gradient(
+          135deg,
+          rgba(212, 168, 83, 0.25),
+          rgba(201, 112, 90, 0.2)
+        );
+        border: 1.5px solid rgba(212, 168, 83, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 28px;
+        flex-shrink: 0;
+        transition: all var(--ease);
+      }
+      .playing-active .np-surah-art {
+        background: linear-gradient(
+          135deg,
+          rgba(212, 168, 83, 0.4),
+          rgba(201, 112, 90, 0.35)
+        );
+        box-shadow: 0 0 24px rgba(212, 168, 83, 0.3);
+      }
+      .np-info {
+        flex: 1;
+        min-width: 0;
+      }
+      .np-surah {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(16px, 4vw, 22px);
+        font-weight: 700;
+        color: white;
+        margin-bottom: 4px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .np-arabic {
+        font-size: clamp(14px, 3.5vw, 20px);
+        color: rgba(212, 168, 83, 0.9);
+        text-align: right;
+        direction: rtl;
+        margin-bottom: 4px;
+        font-family: serif;
+      }
+      .np-meta {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.45);
+        font-weight: 500;
+      }
+      .audio-visualizer {
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        gap: 3px;
+        height: 36px;
+        margin-bottom: 16px;
+        opacity: 0.3;
+        transition: opacity var(--ease);
+      }
+      .audio-visualizer.active {
+        opacity: 1;
+      }
+      .wave-bar {
+        width: 3px;
+        border-radius: 2px;
+        background: linear-gradient(to top, var(--terra-l), var(--gold-l));
+        height: 4px;
+      }
+      @keyframes wave {
+        0%,
+        100% {
+          height: 4px;
+        }
+        50% {
+          height: 28px;
+        }
+      }
+      .audio-visualizer.active .wave-bar:nth-child(1) {
+        animation: wave 1.1s ease-in-out infinite 0s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(2) {
+        animation: wave 1.1s ease-in-out infinite 0.1s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(3) {
+        animation: wave 1.1s ease-in-out infinite 0.2s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(4) {
+        animation: wave 1.1s ease-in-out infinite 0.05s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(5) {
+        animation: wave 1.1s ease-in-out infinite 0.15s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(6) {
+        animation: wave 1.3s ease-in-out infinite 0.25s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(7) {
+        animation: wave 1s ease-in-out infinite 0.08s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(8) {
+        animation: wave 1.2s ease-in-out infinite 0.18s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(9) {
+        animation: wave 1.1s ease-in-out infinite 0.28s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(10) {
+        animation: wave 0.9s ease-in-out infinite 0.03s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(11) {
+        animation: wave 1.4s ease-in-out infinite 0.13s;
+      }
+      .audio-visualizer.active .wave-bar:nth-child(12) {
+        animation: wave 1.1s ease-in-out infinite 0.22s;
+      }
+      .player-progress-wrap {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 18px;
+      }
+      .player-time {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.5);
+        font-weight: 600;
+        flex-shrink: 0;
+        font-variant-numeric: tabular-nums;
+      }
+      .player-prog-bar {
+        flex: 1;
+        height: 6px;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 99px;
+        cursor: pointer;
+        position: relative;
+        transition: height var(--ease);
+      }
+      .player-prog-bar:hover {
+        height: 9px;
+      }
+      .player-prog-fill {
+        height: 100%;
+        border-radius: 99px;
+        background: linear-gradient(90deg, var(--terra-l), var(--gold));
+        transition: width 0.25s linear;
+        pointer-events: none;
+      }
+      .player-prog-thumb {
+        position: absolute;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background: var(--gold);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+        pointer-events: none;
+        transition: left 0.25s linear;
+        opacity: 0;
+      }
+      .player-prog-bar:hover .player-prog-thumb {
+        opacity: 1;
+      }
+      .player-controls {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        margin-bottom: 20px;
+      }
+      .ctrl-btn {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1.5px solid rgba(255, 255, 255, 0.12);
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all var(--ease);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Poppins", sans-serif;
+      }
+      .ctrl-btn:hover {
+        background: rgba(255, 255, 255, 0.15);
+        color: white;
+      }
+      .ctrl-play {
+        width: 62px;
+        height: 62px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--gold) 0%, var(--terra) 100%);
+        border: none;
+        color: white;
+        font-size: 22px;
+        cursor: pointer;
+        transition: all var(--ease);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 6px 24px rgba(201, 112, 90, 0.5);
+      }
+      .ctrl-play:hover {
+        transform: scale(1.08);
+        box-shadow: 0 8px 32px rgba(201, 112, 90, 0.65);
+      }
+      .ctrl-play:active {
+        transform: scale(0.95);
+      }
+      .player-settings {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        margin-bottom: 12px;
+      }
+      @media (min-width: 600px) {
+        .player-settings {
+          flex-direction: row;
+          gap: 20px;
+        }
+      }
+      .setting-group {
+        flex: 1;
+      }
+      .setting-label {
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        color: rgba(255, 255, 255, 0.4);
+        display: block;
+        margin-bottom: 8px;
+      }
+      .range-input {
+        width: 100%;
+        accent-color: var(--gold);
+        height: 4px;
+        cursor: pointer;
+      }
+      .speed-btns {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      .speed-btn {
+        padding: 5px 10px;
+        border-radius: 8px;
+        border: 1.5px solid rgba(255, 255, 255, 0.15);
+        background: rgba(255, 255, 255, 0.05);
+        font-family: "Poppins", sans-serif;
+        font-size: 11px;
+        font-weight: 700;
+        color: rgba(255, 255, 255, 0.55);
+        cursor: pointer;
+        transition: all var(--ease);
+      }
+      .speed-btn:hover {
+        border-color: rgba(212, 168, 83, 0.5);
+        color: var(--gold-l);
+      }
+      .speed-btn.active {
+        background: rgba(212, 168, 83, 0.2);
+        border-color: var(--gold);
+        color: var(--gold);
+      }
+      .player-status {
+        text-align: center;
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.3);
+        margin-top: 4px;
+        font-style: italic;
+      }
+      .surah-section {
+        margin-bottom: 24px;
+      }
+      .surah-search-bar {
+        margin-bottom: 12px;
+      }
+      .surah-search-bar .text-input {
+        background: var(--white);
+        margin-bottom: 10px;
+      }
+      .surah-filter-btns {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      .surah-filter-btns .filter-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+      }
+      .surah-list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        max-height: 420px;
+        overflow-y: auto;
+        padding-right: 4px;
+      }
+      @media (max-width: 700px) {
+        .surah-list {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 400px) {
+        .surah-list {
+          grid-template-columns: 1fr;
+        }
+      }
+      .surah-item {
+        background: var(--white);
+        border-radius: var(--r2);
+        padding: 12px 14px;
+        cursor: pointer;
+        border: 2px solid transparent;
+        transition: all var(--ease);
+        box-shadow: var(--sh-sm);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .surah-item:hover {
+        border-color: var(--gold-l);
+        transform: translateY(-2px);
+      }
+      .surah-item.active-surah {
+        background: linear-gradient(135deg, #fff8ed, #ffefd4);
+        border-color: var(--gold);
+        box-shadow: 0 4px 16px rgba(212, 168, 83, 0.25);
+      }
+      .surah-item.playing-surah {
+        border-color: var(--terra);
+        background: linear-gradient(135deg, #fff5f2, #ffe8e2);
+      }
+      .surah-num {
+        width: 30px;
+        height: 30px;
+        border-radius: 8px;
+        background: var(--peach);
+        color: var(--terra);
+        font-size: 12px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+      .surah-item.active-surah .surah-num {
+        background: var(--gold);
+        color: white;
+      }
+      .surah-item.playing-surah .surah-num {
+        background: var(--terra);
+        color: white;
+      }
+      .surah-info {
+        flex: 1;
+        min-width: 0;
+      }
+      .surah-name {
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 2px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .surah-name-ar {
+        font-size: 13px;
+        color: var(--terra);
+        text-align: right;
+        direction: rtl;
+      }
+      .surah-meta {
+        font-size: 10px;
+        color: var(--text-muted);
+        margin-top: 2px;
+      }
+      .surah-play-icon {
+        font-size: 18px;
+        flex-shrink: 0;
+        opacity: 0.4;
+      }
+      .surah-item:hover .surah-play-icon {
+        opacity: 1;
+      }
+      .surah-item.playing-surah .surah-play-icon {
+        opacity: 1;
+        animation: pulse 1.5s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.2);
+        }
+      }
+      .tilawah-header-card {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 24px;
+        flex-wrap: wrap;
+      }
+      .thc-left {
+        text-align: center;
+        flex-shrink: 0;
+      }
+      .thc-pct {
+        font-family: "Playfair Display", serif;
+        font-size: 52px;
+        font-weight: 700;
+        color: var(--terra);
+        line-height: 1;
+      }
+      .thc-done {
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--text);
+        margin-top: 2px;
+      }
+      .thc-label {
+        font-size: 12px;
+        color: var(--text-muted);
+      }
+      .thc-right {
+        flex: 1;
+        min-width: 180px;
+      }
+      .thc-bar-wrap {
+        height: 10px;
+        background: var(--peach);
+        border-radius: 99px;
+        overflow: hidden;
+        margin: 12px 0 8px;
+      }
+      .thc-bar-fill {
+        height: 100%;
+        background: linear-gradient(90deg, var(--coral), var(--terra));
+        border-radius: 99px;
+        transition: width 0.8s ease;
+      }
+      .thc-note {
+        font-size: 13px;
+        color: var(--text-l);
+      }
+      .thc-est {
+        font-size: 12px;
+        color: var(--text-muted);
+        margin-top: 4px;
+      }
+      .juz-legend {
+        display: flex;
+        gap: 14px;
+        margin-bottom: 12px;
+      }
+      .jleg {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--text-muted);
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .jleg::before {
+        content: "";
+        width: 16px;
+        height: 16px;
+        border-radius: 4px;
+        background: var(--peach);
+        border: 2px solid var(--sand);
+      }
+      .jleg.done::before {
+        background: var(--terra);
+        border-color: var(--terra-d);
+      }
+      .juz-grid {
+        display: grid;
+        grid-template-columns: repeat(10, 1fr);
+        gap: 8px;
+        margin-bottom: 18px;
+      }
+      @media (max-width: 700px) {
+        .juz-grid {
+          grid-template-columns: repeat(6, 1fr);
+        }
+      }
+      @media (max-width: 420px) {
+        .juz-grid {
+          grid-template-columns: repeat(5, 1fr);
+        }
+      }
+      .juz-box {
+        aspect-ratio: 1;
+        border-radius: 10px;
+        background: var(--white);
+        border: 2px solid var(--sand);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all var(--ease);
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--text-m);
+        box-shadow: var(--sh-sm);
+        position: relative;
+      }
+      .juz-box:hover {
+        border-color: var(--terra-l);
+        transform: scale(1.07);
+      }
+      .juz-box.done {
+        background: linear-gradient(135deg, var(--terra-l), var(--terra-d));
+        border-color: var(--terra-d);
+        color: white;
+        box-shadow: 0 4px 16px rgba(201, 112, 90, 0.3);
+      }
+      .juz-num {
+        font-size: 13px;
+        line-height: 1;
+      }
+      .juz-check {
+        font-size: 13px;
+        position: absolute;
+        bottom: 4px;
+        right: 4px;
+      }
+      .two-btn-row {
+        display: flex;
+        gap: 10px;
+      }
+      .two-btn-row .btn-outline,
+      .two-btn-row .btn-primary {
+        flex: 1;
+      }
+
+      /* ── TARGET ── */
+      .target-summary {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+        padding: 24px;
+      }
+      .ts-donut-wrap {
+        position: relative;
+        width: 100px;
+        height: 100px;
+        flex-shrink: 0;
+      }
+      .ts-donut {
+        width: 100%;
+        height: 100%;
+        transform: rotate(-90deg);
+      }
+      .d-bg {
+        fill: none;
+        stroke: var(--peach);
+        stroke-width: 12;
+      }
+      .d-fill {
+        fill: none;
+        stroke: var(--terra);
+        stroke-width: 12;
+        stroke-linecap: round;
+        transition: stroke-dasharray 0.8s ease;
+      }
+      .ts-donut-num {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Playfair Display", serif;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--terra);
+      }
+      .ts-info {
+        flex: 1;
+        min-width: 180px;
+      }
+      .ts-title {
+        font-weight: 700;
+        font-size: 16px;
+        margin-bottom: 6px;
+      }
+      .ts-count {
+        font-size: 14px;
+        color: var(--text-m);
+        margin-bottom: 10px;
+      }
+      .ts-bar-wrap {
+        height: 8px;
+        background: var(--peach);
+        border-radius: 99px;
+        overflow: hidden;
+        margin-bottom: 12px;
+      }
+      .ts-bar-fill {
+        height: 100%;
+        background: linear-gradient(90deg, var(--coral), var(--terra));
+        border-radius: 99px;
+        transition: width 0.8s ease;
+      }
+      .target-list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .target-item {
+        background: var(--white);
+        border-radius: var(--r2);
+        padding: 14px 18px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        box-shadow: var(--sh-sm);
+        border: 2px solid transparent;
+        cursor: pointer;
+        transition: all var(--ease);
+      }
+      .target-item:hover {
+        border-color: var(--peach2);
+      }
+      .target-item.done {
+        background: var(--peach);
+        border-color: var(--terra-l);
+      }
+      .t-check {
+        width: 26px;
+        height: 26px;
+        border: 2px solid var(--sand2);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        transition: all var(--ease);
+        font-size: 14px;
+      }
+      .target-item.done .t-check {
+        background: var(--terra);
+        border-color: var(--terra);
+        color: white;
+      }
+      .t-icon {
+        font-size: 22px;
+      }
+      .t-name {
+        font-weight: 600;
+        font-size: 15px;
+        flex: 1;
+      }
+      .target-item.done .t-name {
+        text-decoration: line-through;
+        color: var(--text-muted);
+      }
+
+      /* ── DOA & DZIKIR ── */
+      .doa-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      @media (max-width: 700px) {
+        .doa-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .doa-card {
+        background: var(--white);
+        border-radius: var(--r);
+        padding: 20px;
+        box-shadow: var(--sh-sm);
+        border-left: 4px solid var(--terra);
+      }
+      .doa-tag {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        color: var(--terra);
+        margin-bottom: 8px;
+      }
+      .doa-title {
+        font-weight: 700;
+        font-size: 15px;
+        color: var(--text);
+        margin-bottom: 10px;
+      }
+      .doa-arabic {
+        font-size: clamp(18px, 4vw, 24px);
+        text-align: right;
+        direction: rtl;
+        line-height: 2.2;
+        color: var(--text);
+        margin-bottom: 10px;
+        font-family: serif;
+      }
+      .doa-latin {
+        font-style: italic;
+        font-size: 13px;
+        color: var(--text-l);
+        line-height: 1.7;
+        margin-bottom: 8px;
+      }
+      .doa-arti {
+        font-size: 13px;
+        color: var(--text-m);
+        line-height: 1.7;
+        padding-top: 8px;
+        border-top: 1px solid var(--peach);
+      }
+
+      /* ── TASBIH ── */
+      .tasbih-page {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+      }
+      .tasbih-presets {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: 24px;
+      }
+      .preset-btn {
+        padding: 8px 16px;
+        border-radius: 99px;
+        border: 1.5px solid var(--peach2);
+        background: var(--white);
+        font-family: "Poppins", sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--terra);
+        cursor: pointer;
+        transition: all var(--ease);
+      }
+      .preset-btn:hover,
+      .preset-btn.active {
+        background: var(--terra);
+        border-color: var(--terra);
+        color: white;
+      }
+      .tasbih-counter-wrap {
+        text-align: center;
+        width: 100%;
+        max-width: 300px;
+      }
+      .tasbih-count {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(80px, 20vw, 120px);
+        font-weight: 700;
+        color: var(--terra);
+        line-height: 1;
+        margin-bottom: 8px;
+      }
+      .tasbih-dzikir {
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--text-m);
+        margin-bottom: 16px;
+      }
+      .tasbih-prog-bar {
+        height: 8px;
+        background: var(--peach);
+        border-radius: 99px;
+        overflow: hidden;
+        margin-bottom: 10px;
+      }
+      .tasbih-prog-fill {
+        height: 100%;
+        background: linear-gradient(90deg, var(--coral), var(--terra));
+        border-radius: 99px;
+        transition: width 0.3s ease;
+      }
+      .tasbih-targets-row {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        margin-bottom: 28px;
+      }
+      .t-target {
+        padding: 6px 16px;
+        border-radius: 99px;
+        border: 1.5px solid var(--sand2);
+        background: var(--white);
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--text-m);
+        cursor: pointer;
+        transition: all var(--ease);
+      }
+      .t-target.active {
+        background: var(--terra);
+        color: white;
+        border-color: var(--terra);
+      }
+      .tasbih-btn {
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--terra-l), var(--terra-d));
+        border: none;
+        color: white;
+        font-family: "Poppins", sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all var(--ease);
+        box-shadow: 0 8px 30px rgba(201, 112, 90, 0.4);
+        margin-bottom: 20px;
+      }
+      .tasbih-btn:hover {
+        transform: scale(1.06);
+        box-shadow: 0 12px 40px rgba(201, 112, 90, 0.5);
+      }
+      .tasbih-btn:active {
+        transform: scale(0.95);
+      }
+
+      /* ── KALENDER ── */
+      .cal-card {
+        padding: 20px;
+      }
+      .cal-head {
+        text-align: center;
+        margin-bottom: 16px;
+      }
+      .cal-month {
+        font-family: "Playfair Display", serif;
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--text);
+      }
+      .cal-period {
+        font-size: 13px;
+        color: var(--text-muted);
+        margin-top: 2px;
+      }
+      .cal-days-header {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        margin-bottom: 8px;
+      }
+      .cal-days-header span {
+        text-align: center;
+        font-size: 11px;
+        font-weight: 700;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        padding: 6px 0;
+      }
+      .cal-grid {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 4px;
+      }
+      .cal-cell {
+        aspect-ratio: 1;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: all var(--ease);
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--text);
+        position: relative;
+      }
+      .cal-cell:hover {
+        background: var(--peach);
+      }
+      .cal-cell.today {
+        background: var(--terra);
+        color: white;
+        font-weight: 700;
+      }
+      .cal-cell.jumat {
+        color: var(--terra);
+        font-weight: 700;
+      }
+      .cal-cell.marked::after {
+        content: "";
+        position: absolute;
+        bottom: 3px;
+        width: 6px;
+        height: 6px;
+        background: var(--gold);
+        border-radius: 50%;
+      }
+      .cal-cell.empty {
+        cursor: default;
+        pointer-events: none;
+      }
+      .cal-cell .cal-hari {
+        font-size: 9px;
+        color: inherit;
+        opacity: 0.6;
+      }
+      .cal-legend {
+        display: flex;
+        gap: 16px;
+        margin-top: 14px;
+        flex-wrap: wrap;
+      }
+      .cl {
+        font-size: 11px;
+        font-weight: 500;
+        color: var(--text-muted);
+      }
+      .today-cl {
+        color: var(--terra);
+      }
+      .jumat-cl {
+        color: var(--terra);
+        font-weight: 600;
+      }
+      .marked-cl {
+        color: var(--gold-d);
+      }
+      .cal-detail-card {
+        border-left: 4px solid var(--terra);
+      }
+      .cdc-head {
+        font-family: "Playfair Display", serif;
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--terra);
+        margin-bottom: 10px;
+      }
+      .cdc-body {
+        font-size: 14px;
+        color: var(--text-m);
+        line-height: 1.8;
+        margin-bottom: 12px;
+      }
+      .cdc-jadwal {
+        font-size: 13px;
+        color: var(--text-l);
+      }
+
+      /* ── ZAKAT ── */
+      .info-box {
+        background: rgba(212, 168, 83, 0.12);
+        border: 1px solid rgba(212, 168, 83, 0.3);
+        border-radius: var(--r2);
+        padding: 12px 14px;
+        font-size: 13px;
+        color: var(--gold-d);
+        line-height: 1.6;
+        margin-bottom: 18px;
+      }
+      .field-label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-m);
+        margin-bottom: 6px;
+      }
+      .text-input + .field-label {
+        margin-top: 14px;
+      }
+      .zakat-result {
+        background: var(--cream2);
+        border-radius: var(--r2);
+        padding: 16px;
+        margin-top: 20px;
+      }
+      .zr-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--peach);
+        font-size: 14px;
+      }
+      .zr-row:last-child {
+        border-bottom: none;
+      }
+      .zr-row span:last-child {
+        font-weight: 700;
+        color: var(--text);
+      }
+      .zr-highlight span:first-child {
+        color: var(--terra);
+        font-weight: 600;
+      }
+      .zr-highlight span:last-child {
+        color: var(--terra);
+        font-size: 17px;
+      }
+
+      /* ── MENU ── */
+      .menu-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+      @media (max-width: 900px) {
+        .menu-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 480px) {
+        .menu-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .menu-card {
+        background: var(--white);
+        border-radius: var(--r);
+        overflow: hidden;
+        box-shadow: var(--sh-sm);
+        border: 1px solid rgba(228, 195, 160, 0.3);
+        transition: all var(--ease);
+        cursor: pointer;
+      }
+      .menu-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--sh-md);
+      }
+      .menu-img {
+        height: 120px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 44px;
+      }
+      .menu-img-sahur {
+        background: linear-gradient(135deg, #f0e4d8 0%, #e8d5c0 100%);
+      }
+      .menu-img-buka {
+        background: linear-gradient(135deg, #ffe4d4 0%, #fdd4b8 100%);
+      }
+      .menu-img-takjil {
+        background: linear-gradient(135deg, #fff3d4 0%, #fde8b0 100%);
+      }
+      .menu-img-sehat {
+        background: linear-gradient(135deg, #e8f4e8 0%, #d4ecd4 100%);
+      }
+      .menu-body {
+        padding: 14px;
+      }
+      .menu-tag {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        background: var(--peach);
+        color: var(--terra);
+        padding: 3px 8px;
+        border-radius: 99px;
+        display: inline-block;
+        margin-bottom: 6px;
+      }
+      .menu-name {
+        font-weight: 700;
+        font-size: 14px;
+        color: var(--text);
+        margin-bottom: 4px;
+      }
+      .menu-desc {
+        font-size: 12px;
+        color: var(--text-muted);
+        line-height: 1.6;
+      }
+      .menu-calori {
+        font-size: 11px;
+        color: var(--gold-d);
+        font-weight: 600;
+        margin-top: 6px;
+      }
+
+      /* ── ARTIKEL ── */
+      .artikel-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .artikel-card {
+        background: var(--white);
+        border-radius: var(--r);
+        padding: 18px 20px;
+        box-shadow: var(--sh-sm);
+        border: 1px solid rgba(228, 195, 160, 0.3);
+        display: flex;
+        gap: 16px;
+        cursor: pointer;
+        transition: all var(--ease);
+      }
+      .artikel-card:hover {
+        transform: translateX(5px);
+        box-shadow: var(--sh-md);
+        border-left: 4px solid var(--terra);
+      }
+      .artikel-emoji {
+        font-size: 32px;
+        flex-shrink: 0;
+      }
+      .artikel-tag {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        color: var(--terra);
+        margin-bottom: 4px;
+      }
+      .artikel-title {
+        font-weight: 700;
+        font-size: 15px;
+        color: var(--text);
+        margin-bottom: 6px;
+        line-height: 1.4;
+      }
+      .artikel-snippet {
+        font-size: 13px;
+        color: var(--text-muted);
+        line-height: 1.6;
+      }
+      .artikel-meta {
+        font-size: 11px;
+        color: var(--text-muted);
+        margin-top: 6px;
+      }
+
+      /* ── CATATAN ── */
+      .catatan-editor {
+        padding: 20px;
+      }
+      .ce-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+      .ce-date {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-m);
+      }
+      .ce-mood {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .mood-label {
+        font-size: 12px;
+        color: var(--text-muted);
+      }
+      .mood-btn {
+        font-size: 20px;
+        cursor: pointer;
+        padding: 4px;
+        border-radius: 8px;
+        transition: all var(--ease);
+        opacity: 0.6;
+      }
+      .mood-btn:hover,
+      .mood-btn.active {
+        opacity: 1;
+        transform: scale(1.2);
+      }
+      .ce-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 10px;
+      }
+      .char-count {
+        font-size: 11px;
+        color: var(--text-muted);
+      }
+      .catatan-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      .cst-card {
+        background: var(--white);
+        border-radius: var(--r2);
+        padding: 16px;
+        text-align: center;
+        box-shadow: var(--sh-sm);
+        border: 1px solid rgba(228, 195, 160, 0.3);
+      }
+      .cst-num {
+        font-family: "Playfair Display", serif;
+        font-size: 32px;
+        font-weight: 700;
+        color: var(--terra);
+      }
+      .cst-lbl {
+        font-size: 11px;
+        color: var(--text-muted);
+        margin-top: 2px;
+      }
+      .search-wrap {
+        margin-bottom: 14px;
+      }
+      .catatan-card {
+        background: var(--white);
+        border-radius: var(--r2);
+        padding: 18px 20px;
+        box-shadow: var(--sh-sm);
+        border: 1px solid rgba(228, 195, 160, 0.3);
+        margin-bottom: 10px;
+        position: relative;
+      }
+      .catatan-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 8px;
+      }
+      .catatan-date {
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--text-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .catatan-mood {
+        font-size: 16px;
+      }
+      .catatan-text {
+        font-size: 14px;
+        color: var(--text);
+        line-height: 1.75;
+      }
+      .catatan-del {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        background: none;
+        border: none;
+        font-size: 15px;
+        color: var(--text-muted);
+        cursor: pointer;
+        padding: 3px 7px;
+        border-radius: 6px;
+        transition: all var(--ease);
+      }
+      .catatan-del:hover {
+        background: #fee;
+        color: #c55;
+      }
+
+      /* ── STATISTIK ── */
+      .stat-grid-4 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+        margin-bottom: 14px;
+      }
+      @media (max-width: 700px) {
+        .stat-grid-4 {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      .stat-card {
+        border-radius: var(--r);
+        padding: 22px 16px;
+        text-align: center;
+        border: none;
+        box-shadow: var(--sh-sm);
+      }
+      .tc-card {
+        background: linear-gradient(135deg, #fdeee9 0%, #fad8ce 100%);
+      }
+      .gold-card {
+        background: linear-gradient(135deg, #fdf8e4 0%, #f8ecca 100%);
+      }
+      .peach-card {
+        background: linear-gradient(135deg, #fef4ee 0%, #fde4d4 100%);
+      }
+      .sand-card {
+        background: linear-gradient(135deg, #fdf8f0 0%, #f8ede0 100%);
+      }
+      .sc-icon {
+        font-size: 28px;
+        margin-bottom: 8px;
+      }
+      .sc-val {
+        font-family: "Playfair Display", serif;
+        font-size: 38px;
+        font-weight: 700;
+        color: var(--terra);
+        line-height: 1;
+        margin-bottom: 4px;
+      }
+      .sc-lbl {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text);
+        margin-bottom: 2px;
+      }
+      .sc-sub {
+        font-size: 11px;
+        color: var(--text-muted);
+      }
+      .weekly-chart {
+        display: flex;
+        align-items: flex-end;
+        gap: 6px;
+        height: 160px;
+        padding: 10px 0 4px;
+      }
+      .wc-col {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+        height: 100%;
+        justify-content: flex-end;
+      }
+      .wc-bars {
+        display: flex;
+        gap: 2px;
+        align-items: flex-end;
+        height: 120px;
+      }
+      .wc-bar {
+        width: 8px;
+        border-radius: 4px 4px 0 0;
+        min-height: 4px;
+        transition: height 0.8s ease;
+      }
+      .wc-bar.b-sholat {
+        background: var(--terra-l);
+      }
+      .wc-bar.b-tilawah {
+        background: var(--gold-l);
+      }
+      .wc-bar.b-target {
+        background: var(--coral);
+      }
+      .wc-day {
+        font-size: 10px;
+        font-weight: 600;
+        color: var(--text-muted);
+      }
+      .chart-legend {
+        display: flex;
+        gap: 16px;
+        margin-top: 10px;
+        font-size: 12px;
+        color: var(--text-m);
+      }
+      .khatam-inner {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+      .khatam-svg {
+        width: 140px;
+        height: 140px;
+        flex-shrink: 0;
+        transform: rotate(-90deg);
+      }
+      .ks-bg {
+        fill: none;
+        stroke: var(--peach);
+        stroke-width: 14;
+      }
+      .ks-fill {
+        fill: none;
+        stroke: var(--terra);
+        stroke-width: 14;
+        stroke-linecap: round;
+        transition: stroke-dasharray 0.8s ease;
+      }
+      .ks-pct {
+        fill: var(--terra);
+        font-family: "Playfair Display", serif;
+        font-size: 18px;
+        font-weight: 700;
+        transform: rotate(90deg);
+        transform-origin: 70px 70px;
+      }
+      .ks-sub {
+        fill: var(--text-muted);
+        font-size: 10px;
+        transform: rotate(90deg);
+        transform-origin: 70px 70px;
+      }
+      .khatam-info {
+        flex: 1;
+        min-width: 180px;
+      }
+      .ki-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--peach);
+        font-size: 14px;
+      }
+      .ki-row:last-child {
+        border-bottom: none;
+      }
+      .ki-row span {
+        color: var(--text-m);
+      }
+      .ki-row strong {
+        color: var(--text);
+      }
+      .sr-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--cream2);
+        font-size: 14px;
+      }
+      .sr-row:last-child {
+        border-bottom: none;
+      }
+      .sr-row span {
+        color: var(--text-m);
+      }
+      .sr-row strong {
+        color: var(--text);
+        font-weight: 700;
+      }
+
+      /* ── BUTTONS ── */
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 13px 24px;
+        background: linear-gradient(
+          135deg,
+          var(--terra) 0%,
+          var(--terra-d) 100%
+        );
+        color: white;
+        border: none;
+        border-radius: var(--r2);
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all var(--ease);
+        text-align: center;
+      }
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(201, 112, 90, 0.35);
+      }
+      .btn-outline {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 24px;
+        background: transparent;
+        color: var(--terra);
+        border: 2px solid var(--peach2);
+        border-radius: var(--r2);
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all var(--ease);
+        text-align: center;
+      }
+      .btn-outline:hover {
+        background: var(--peach);
+        border-color: var(--terra-l);
+      }
+      .btn-ghost {
+        background: none;
+        border: none;
+        color: var(--terra);
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        padding: 6px 12px;
+        border-radius: var(--r2);
+        transition: background var(--ease);
+      }
+      .btn-ghost:hover {
+        background: var(--peach);
+      }
+      .btn-ghost.sm {
+        font-size: 12px;
+        padding: 5px 10px;
+      }
+
+      /* ── TABS ── */
+      .tab-bar {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+      }
+      .tab-btn {
+        padding: 9px 18px;
+        border-radius: var(--r2);
+        border: 1.5px solid var(--sand);
+        background: var(--white);
+        font-family: "Poppins", sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-m);
+        cursor: pointer;
+        transition: all var(--ease);
+      }
+      .tab-btn:hover {
+        border-color: var(--terra-l);
+        color: var(--terra);
+      }
+      .tab-btn.active {
+        background: var(--terra);
+        border-color: var(--terra);
+        color: white;
+      }
+      .tab-content {
+        display: none;
+      }
+      .tab-content.active {
+        display: block;
+        animation: fadeUp 0.3s ease;
+      }
+
+      /* ── FILTER BAR ── */
+      .filter-bar {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 18px;
+        flex-wrap: wrap;
+      }
+      .filter-btn {
+        padding: 8px 16px;
+        border-radius: 99px;
+        border: 1.5px solid var(--sand);
+        background: var(--white);
+        font-family: "Poppins", sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-m);
+        cursor: pointer;
+        transition: all var(--ease);
+      }
+      .filter-btn.active,
+      .filter-btn:hover {
+        background: var(--terra);
+        border-color: var(--terra);
+        color: white;
+      }
+
+      /* ── INPUTS ── */
+      .text-input,
+      .select-input,
+      .textarea-input {
+        width: 100%;
+        padding: 12px 16px;
+        background: var(--cream);
+        border: 1.5px solid var(--sand);
+        border-radius: var(--r2);
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        color: var(--text);
+        outline: none;
+        transition: border-color var(--ease);
+      }
+      .text-input:focus,
+      .select-input:focus,
+      .textarea-input:focus {
+        border-color: var(--terra-l);
+        background: var(--white);
+      }
+      .textarea-input {
+        min-height: 150px;
+        resize: vertical;
+        margin-bottom: 0;
+      }
+      .select-input {
+        appearance: none;
+        cursor: pointer;
+      }
+
+      /* ── EMPTY ── */
+      .empty-state {
+        text-align: center;
+        padding: 50px 20px;
+        color: var(--text-muted);
+        font-size: 14px;
+      }
+      .empty-icon {
+        font-size: 44px;
+        display: block;
+        margin-bottom: 12px;
+      }
+
+      /* ── TOAST ── */
+      .toast {
+        position: fixed;
+        bottom: 24px;
+        left: 50%;
+        transform: translateX(-50%) translateY(100px);
+        background: var(--text);
+        color: white;
+        padding: 12px 24px;
+        border-radius: 99px;
+        font-size: 13px;
+        font-weight: 600;
+        z-index: 999;
+        transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        white-space: nowrap;
+        box-shadow: var(--sh-lg);
+      }
+      .toast.show {
+        transform: translateX(-50%) translateY(0);
+      }
+
+      /* ── KHATAM CARD ── */
+      .khatam-card {
+        padding: 24px;
+      }
+      .summary-rows .sr-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--cream2);
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-brand">
+          <span class="brand-moon">☽</span>
+          <div>
+            <div class="brand-name">Ramadhan<em>ku</em></div>
+            <div class="brand-loc">📍 Palembang 1447H</div>
+          </div>
+        </div>
+        <button class="sidebar-close" id="sidebarClose">✕</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" data-section="home"
+          ><i>🏠</i>Home Dashboard</a
+        >
+        <a href="#" class="nav-item" data-section="jadwal"
+          ><i>🕌</i>Jadwal Sholat</a
+        >
+        <a href="#" class="nav-item" data-section="tilawah"
+          ><i>📖</i>Tilawah Tracker</a
+        >
+        <a href="#" class="nav-item" data-section="target"
+          ><i>🎯</i>Target Ibadah</a
+        >
+        <a href="#" class="nav-item" data-section="doa"
+          ><i>🤲</i>Doa & Dzikir</a
+        >
+        <a href="#" class="nav-item" data-section="kalender"
+          ><i>📅</i>Kalender Ramadhan</a
+        >
+        <a href="#" class="nav-item" data-section="zakat"
+          ><i>💰</i>Zakat Calculator</a
+        >
+        <a href="#" class="nav-item" data-section="menu"
+          ><i>🍽</i>Menu Sahur & Buka</a
+        >
+        <a href="#" class="nav-item" data-section="kajian"
+          ><i>📚</i>Kajian & Artikel</a
+        >
+        <a href="#" class="nav-item" data-section="catatan"
+          ><i>📝</i>Catatan Harian</a
+        >
+        <a href="#" class="nav-item" data-section="statistik"
+          ><i>📊</i>Statistik Ibadah</a
+        >
+      </nav>
+      <div class="sidebar-footer">Sumber: Kemenag RI 2026</div>
+    </aside>
+
+    <header class="navbar" id="mainNavbar">
+      <div class="navbar-inner">
+        <button class="hamburger" id="hamburgerBtn">
+          <span></span><span></span><span></span>
+        </button>
+        <a class="navbar-brand" href="#"
+          ><span class="brand-moon">☽</span
+          ><span class="brand-name">Ramadhan<em>ku</em></span></a
+        >
+        <nav class="desktop-nav">
+          <a class="nav-item active" data-section="home" href="#">Home</a>
+          <a class="nav-item" data-section="jadwal" href="#">Sholat</a>
+          <a class="nav-item" data-section="tilawah" href="#">Tilawah</a>
+          <a class="nav-item" data-section="target" href="#">Target</a>
+          <a class="nav-item" data-section="doa" href="#">Doa</a>
+          <a class="nav-item" data-section="kalender" href="#">Kalender</a>
+          <a class="nav-item" data-section="zakat" href="#">Zakat</a>
+          <a class="nav-item" data-section="menu" href="#">Menu</a>
+          <a class="nav-item" data-section="statistik" href="#">Statistik</a>
+        </nav>
+        <div class="navbar-meta">
+          <div class="nav-loc">📍 Palembang</div>
+          <div class="nav-date" id="navbarDate"></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- ═══════════════ HOME ═══════════════ -->
+      <section class="section active" id="section-home">
+        <div class="hero-banner">
+          <div class="hero-deco">❋</div>
+          <p class="hero-eyebrow">Marhaban Ya</p>
+          <h1 class="hero-title">Ramadhan <em>1447H</em></h1>
+          <p class="hero-caption">
+            Hari pertama: Kamis, 19 Februari 2026 • Kota Palembang
+          </p>
+          <div class="hero-deco right">❋</div>
+        </div>
+        <div class="container">
+          <div class="home-hero-grid">
+            <div class="card card-dark-glass">
+              <div class="cdg-top">
+                <div class="cdg-label">🌙 Buka Puasa dalam</div>
+                <div class="cdg-time" id="countdownBukaTime">Maghrib: —</div>
+              </div>
+              <div class="cdg-countdown">
+                <div class="cdg-block">
+                  <span class="cdg-num" id="cd-h">00</span
+                  ><span class="cdg-unit">Jam</span>
+                </div>
+                <span class="cdg-sep">:</span>
+                <div class="cdg-block">
+                  <span class="cdg-num" id="cd-m">00</span
+                  ><span class="cdg-unit">Menit</span>
+                </div>
+                <span class="cdg-sep">:</span>
+                <div class="cdg-block">
+                  <span class="cdg-num" id="cd-s">00</span
+                  ><span class="cdg-unit">Detik</span>
+                </div>
+              </div>
+              <div class="cdg-bottom" id="imsak-info">⏰ Memuat...</div>
+            </div>
+            <div class="card card-hari">
+              <div class="hari-top">Hari ke-</div>
+              <div class="hari-num" id="hariRamadhan">1</div>
+              <div class="hari-caption">dari 30 hari Ramadhan 1447H</div>
+              <div class="hari-bar-wrap">
+                <div
+                  class="hari-bar-fill"
+                  id="hariFill"
+                  style="width: 3.33%"
+                ></div>
+              </div>
+              <div class="hari-sisa" id="hariSisa">Sisa 29 hari lagi</div>
+            </div>
+          </div>
+          <div class="sholat-strip" id="sholatStrip"></div>
+          <div class="card card-quote">
+            <span class="quote-ornament">"</span>
+            <p class="quote-text" id="quoteText">Loading...</p>
+            <p class="quote-src" id="quoteSource"></p>
+            <button class="btn-ghost" onclick="randomQuote()">
+              ↻ Quote lain
+            </button>
+          </div>
+          <h2 class="sec-title">📊 Progress Ibadah Hari Ini</h2>
+          <div class="prog-grid">
+            <div class="prog-card" onclick="navigateTo('target')">
+              <div class="prog-icon-wrap tc-bg">🕌</div>
+              <div class="prog-label">Sholat 5 Waktu</div>
+              <div class="prog-val" id="hp-sholat">0/5</div>
+              <div class="prog-bar">
+                <div class="prog-fill" id="hf-sholat" style="width: 0%"></div>
+              </div>
+            </div>
+            <div class="prog-card" onclick="navigateTo('tilawah')">
+              <div class="prog-icon-wrap gold-bg">📖</div>
+              <div class="prog-label">Tilawah Juz</div>
+              <div class="prog-val" id="hp-tilawah">0/30</div>
+              <div class="prog-bar">
+                <div class="prog-fill" id="hf-tilawah" style="width: 0%"></div>
+              </div>
+            </div>
+            <div class="prog-card" onclick="navigateTo('target')">
+              <div class="prog-icon-wrap peach-bg">🎯</div>
+              <div class="prog-label">Target Harian</div>
+              <div class="prog-val" id="hp-target">0%</div>
+              <div class="prog-bar">
+                <div class="prog-fill" id="hf-target" style="width: 0%"></div>
+              </div>
+            </div>
+            <div class="prog-card" onclick="navigateTo('catatan')">
+              <div class="prog-icon-wrap sand-bg">📝</div>
+              <div class="prog-label">Catatan</div>
+              <div class="prog-val" id="hp-catatan">0</div>
+              <div class="prog-bar">
+                <div class="prog-fill" id="hf-catatan" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="home-cards-row">
+            <div class="card card-tip">
+              <div class="tip-badge">✨ Tips Ramadhan Hari Ini</div>
+              <p class="tip-text" id="tipText"></p>
+            </div>
+            <div class="card card-niat">
+              <div
+                class="tip-badge"
+                style="background: rgba(212, 168, 83, 0.15); color: #b8800d"
+              >
+                📿 Niat Puasa
+              </div>
+              <p class="niat-ar">
+                نَوَيْتُ صَوْمَ غَدٍ عَنْ أَدَاءِ فَرْضِ شَهْرِ رَمَضَانَ هَذِهِ
+                السَّنَةِ لِلَّهِ تَعَالَى
+              </p>
+              <p class="niat-latin">
+                Nawaitu shauma ghadin 'an adaa'i fardhi syahri ramadhaana
+                haadzihis sanati lillaahi ta'aalaa
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ JADWAL SHOLAT ═══════════════ -->
+      <section class="section" id="section-jadwal">
+        <div class="page-hero h-terracotta">
+          <h1>🕌 Jadwal Sholat</h1>
+          <p>Palembang, Sumatera Selatan — Ramadhan 1447H</p>
+          <p class="hero-source">Sumber: Kementerian Agama RI 2026</p>
+        </div>
+        <div class="container">
+          <div class="card next-sholat-big">
+            <div class="nsb-left">
+              <div class="nsb-lbl">⏰ Sholat Berikutnya</div>
+              <div class="nsb-name" id="nextSholatName">—</div>
+              <div class="nsb-cd">
+                <span id="ns-h">00</span>:<span id="ns-m">00</span>:<span
+                  id="ns-s"
+                  >00</span
+                ><span class="nsb-unit">lagi</span>
+              </div>
+            </div>
+            <div class="nsb-right">
+              <div class="nsb-waktu" id="ns-waktu">—</div>
+              <div class="nsb-kota">Palembang</div>
+            </div>
+          </div>
+          <div class="sholat-cards" id="sholatCards"></div>
+          <div class="hari-picker-card card">
+            <div class="hpc-left">
+              <div class="hpc-title">📋 Lihat Jadwal Hari Ke-</div>
+              <div class="hpc-sub">
+                Pilih hari Ramadhan untuk melihat jadwal sholat
+              </div>
+            </div>
+            <select
+              id="hariSelect"
+              class="select-input"
+              onchange="updateJadwalHari()"
+              style="max-width: 160px"
+            ></select>
+          </div>
+          <h2 class="sec-title">📅 Tabel Imsakiyah Lengkap Palembang</h2>
+          <div class="table-scroll">
+            <table class="imsakiyah-table" id="imsakiyahTable">
+              <thead>
+                <tr>
+                  <th>Hari</th>
+                  <th>Tgl</th>
+                  <th>Imsak</th>
+                  <th>Subuh</th>
+                  <th>Dzuhur</th>
+                  <th>Ashar</th>
+                  <th>Maghrib</th>
+                  <th>Isya</th>
+                </tr>
+              </thead>
+              <tbody id="imsakiyahBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ TILAWAH ═══════════════ -->
+      <section class="section" id="section-tilawah">
+        <div class="page-hero h-gold">
+          <h1>📖 Tilawah & Murottal</h1>
+          <p>
+            Ngaji bareng — dengarkan & tandai progress khatam Al-Qur'an 30 juz
+          </p>
+        </div>
+        <div class="container">
+          <div class="player-card">
+            <div class="player-top">
+              <div class="qari-label">🎙 Pilih Qari (Pembaca)</div>
+              <div class="qari-list" id="qariList"></div>
+            </div>
+            <div class="now-playing" id="nowPlaying">
+              <div class="np-surah-art" id="npArt">☽</div>
+              <div class="np-info">
+                <div class="np-surah" id="npSurah">Pilih Surah untuk Mulai</div>
+                <div class="np-arabic" id="npArabic"></div>
+                <div class="np-meta" id="npMeta">
+                  Al-Qur'an 30 Juz • Murottal
+                </div>
+              </div>
+            </div>
+            <div class="audio-visualizer" id="audioVisualizer">
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+              <div class="wave-bar"></div>
+            </div>
+            <div class="player-progress-wrap">
+              <span class="player-time" id="playerCurrent">0:00</span>
+              <div
+                class="player-prog-bar"
+                id="playerProgBar"
+                onclick="seekAudio(event)"
+              >
+                <div
+                  class="player-prog-fill"
+                  id="playerProgFill"
+                  style="width: 0%"
+                ></div>
+                <div
+                  class="player-prog-thumb"
+                  id="playerProgThumb"
+                  style="left: 0%"
+                ></div>
+              </div>
+              <span class="player-time" id="playerDuration">0:00</span>
+            </div>
+            <div class="player-controls">
+              <button
+                class="ctrl-btn"
+                onclick="prevSurah()"
+                title="Surah Sebelumnya"
+              >
+                ⏮
+              </button>
+              <button
+                class="ctrl-btn"
+                onclick="skipBack()"
+                title="Mundur 10 detik"
+              >
+                ↩ 10s
+              </button>
+              <button class="ctrl-play" id="playBtn" onclick="togglePlay()">
+                ▶
+              </button>
+              <button
+                class="ctrl-btn"
+                onclick="skipFwd()"
+                title="Maju 10 detik"
+              >
+                10s ↪
+              </button>
+              <button
+                class="ctrl-btn"
+                onclick="nextSurah()"
+                title="Surah Berikutnya"
+              >
+                ⏭
+              </button>
+            </div>
+            <div class="player-settings">
+              <div class="setting-group">
+                <span class="setting-label">🔊 Volume</span>
+                <input
+                  type="range"
+                  class="range-input"
+                  id="volumeRange"
+                  min="0"
+                  max="1"
+                  step="0.05"
+                  value="1"
+                  oninput="setVolume(this.value)"
+                />
+              </div>
+              <div class="setting-group">
+                <span class="setting-label">⚡ Kecepatan</span>
+                <div class="speed-btns">
+                  <button class="speed-btn" onclick="setSpeed(0.75,this)">
+                    ×0.75
+                  </button>
+                  <button class="speed-btn active" onclick="setSpeed(1,this)">
+                    ×1
+                  </button>
+                  <button class="speed-btn" onclick="setSpeed(1.25,this)">
+                    ×1.25
+                  </button>
+                  <button class="speed-btn" onclick="setSpeed(1.5,this)">
+                    ×1.5
+                  </button>
+                </div>
+              </div>
+              <div class="setting-group">
+                <span class="setting-label">🔁 Mode</span>
+                <div class="speed-btns">
+                  <button
+                    class="speed-btn active"
+                    id="modeOnce"
+                    onclick="setMode('once',this)"
+                  >
+                    Satu kali
+                  </button>
+                  <button
+                    class="speed-btn"
+                    id="modeLoop"
+                    onclick="setMode('loop',this)"
+                  >
+                    Ulang
+                  </button>
+                  <button
+                    class="speed-btn"
+                    id="modeNext"
+                    onclick="setMode('next',this)"
+                  >
+                    Lanjut
+                  </button>
+                </div>
+              </div>
+            </div>
+            <audio id="quranAudio" preload="none"></audio>
+            <div class="player-status" id="playerStatus">
+              Pilih surah dari daftar di bawah untuk memulai tilawah
+            </div>
+          </div>
+          <div class="surah-section">
+            <div class="surah-search-bar">
+              <input
+                type="text"
+                id="surahSearch"
+                class="text-input"
+                placeholder="🔍 Cari surah..."
+                oninput="filterSurah()"
+              />
+              <div class="surah-filter-btns">
+                <button
+                  class="filter-btn active"
+                  onclick="filterSurahByJuz(0,this)"
+                >
+                  Semua
+                </button>
+                <button class="filter-btn" onclick="filterSurahByJuz(1,this)">
+                  Juz 1
+                </button>
+                <button class="filter-btn" onclick="filterSurahByJuz(2,this)">
+                  Juz 2
+                </button>
+                <button class="filter-btn" onclick="filterSurahByJuz(3,this)">
+                  Juz 3-5
+                </button>
+                <button class="filter-btn" onclick="filterSurahByJuz(4,this)">
+                  Juz 6-10
+                </button>
+                <button class="filter-btn" onclick="filterSurahByJuz(5,this)">
+                  Juz 11-20
+                </button>
+                <button class="filter-btn" onclick="filterSurahByJuz(6,this)">
+                  Juz 21-30
+                </button>
+              </div>
+            </div>
+            <div class="surah-list" id="surahList"></div>
+          </div>
+          <h2 class="sec-title">📊 Progress Khatam 30 Juz</h2>
+          <div class="card tilawah-header-card">
+            <div class="thc-left">
+              <div class="thc-pct" id="tilawahPct">0%</div>
+              <div class="thc-done" id="tilawahDone">0 juz</div>
+              <div class="thc-label">dari 30 juz</div>
+            </div>
+            <div class="thc-right">
+              <div class="thc-bar-wrap">
+                <div
+                  class="thc-bar-fill"
+                  id="tilawahBar"
+                  style="width: 0%"
+                ></div>
+              </div>
+              <div class="thc-note" id="tilawahNote">
+                Ketuk juz di grid untuk menandai selesai
+              </div>
+              <div class="thc-est" id="tilawahEst"></div>
+            </div>
+          </div>
+          <div class="juz-legend">
+            <span class="jleg done">✓ Selesai</span>
+            <span class="jleg">Belum</span>
+          </div>
+          <div class="juz-grid" id="juzGrid"></div>
+          <div class="two-btn-row">
+            <button class="btn-outline" onclick="resetTilawah()">
+              🔄 Reset Progress
+            </button>
+            <button class="btn-primary" onclick="markAllJuz()">
+              ✅ Tandai Semua
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ TARGET IBADAH ═══════════════ -->
+      <section class="section" id="section-target">
+        <div class="page-hero h-peach">
+          <h1>🎯 Target Ibadah</h1>
+          <p id="targetDateHero">Checklist harian Ramadhan 1447H</p>
+        </div>
+        <div class="container">
+          <div class="card target-summary">
+            <div class="ts-donut-wrap">
+              <svg class="ts-donut" viewBox="0 0 100 100">
+                <circle class="d-bg" cx="50" cy="50" r="40" />
+                <circle
+                  class="d-fill"
+                  id="donutFill"
+                  cx="50"
+                  cy="50"
+                  r="40"
+                  stroke-dasharray="0 251.2"
+                  stroke-dashoffset="62.8"
+                />
+              </svg>
+              <div class="ts-donut-num" id="donutLabel">0%</div>
+            </div>
+            <div class="ts-info">
+              <div class="ts-title">Pencapaian Hari Ini</div>
+              <div class="ts-count">
+                <span id="targetDone">0</span> dari
+                <span id="targetTotal">10</span> target tercapai
+              </div>
+              <div class="ts-bar-wrap">
+                <div class="ts-bar-fill" id="targetBar" style="width: 0%"></div>
+              </div>
+              <button class="btn-ghost sm" onclick="resetTarget()">
+                🔄 Reset Harian
+              </button>
+            </div>
+          </div>
+          <div class="target-list" id="targetList"></div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ DOA & DZIKIR ═══════════════ -->
+      <section class="section" id="section-doa">
+        <div class="page-hero h-cream">
+          <h1>🤲 Doa & Dzikir</h1>
+          <p>Kumpulan doa & dzikir pilihan bulan Ramadhan</p>
+        </div>
+        <div class="container">
+          <div class="tab-bar">
+            <button class="tab-btn active" onclick="showDoaTab('doa',this)">
+              📿 Doa Ramadhan
+            </button>
+            <button class="tab-btn" onclick="showDoaTab('dzikir',this)">
+              🌿 Dzikir Harian
+            </button>
+            <button class="tab-btn" onclick="showDoaTab('tasbih',this)">
+              📿 Tasbih Digital
+            </button>
+          </div>
+          <div id="tab-doa" class="tab-content active">
+            <div id="doaList" class="doa-grid"></div>
+          </div>
+          <div id="tab-dzikir" class="tab-content">
+            <div id="dzikirList" class="doa-grid"></div>
+          </div>
+          <div id="tab-tasbih" class="tab-content">
+            <div class="tasbih-page">
+              <div class="tasbih-presets">
+                <button
+                  class="preset-btn active"
+                  onclick="setTasbihLabel('SubhanAllah',this)"
+                >
+                  SubhanAllah
+                </button>
+                <button
+                  class="preset-btn"
+                  onclick="setTasbihLabel('Alhamdulillah',this)"
+                >
+                  Alhamdulillah
+                </button>
+                <button
+                  class="preset-btn"
+                  onclick="setTasbihLabel('Allahu Akbar',this)"
+                >
+                  Allahu Akbar
+                </button>
+                <button
+                  class="preset-btn"
+                  onclick="setTasbihLabel('La ilaha illallah',this)"
+                >
+                  La ilaha illallah
+                </button>
+                <button
+                  class="preset-btn"
+                  onclick="setTasbihLabel('Astaghfirullah',this)"
+                >
+                  Astaghfirullah
+                </button>
+              </div>
+              <div class="tasbih-counter-wrap">
+                <div class="tasbih-count" id="tasbihCount">0</div>
+                <div class="tasbih-dzikir" id="tasbihLabel">SubhanAllah</div>
+                <div class="tasbih-prog-bar">
+                  <div
+                    class="tasbih-prog-fill"
+                    id="tasbihFill"
+                    style="width: 0%"
+                  ></div>
+                </div>
+                <div class="tasbih-targets-row">
+                  <span class="t-target active" onclick="setTarget(33,this)"
+                    >33×</span
+                  >
+                  <span class="t-target" onclick="setTarget(99,this)">99×</span>
+                  <span class="t-target" onclick="setTarget(100,this)"
+                    >100×</span
+                  >
+                </div>
+              </div>
+              <button
+                class="tasbih-btn"
+                id="tasbihBtn"
+                onclick="incrementTasbih()"
+              >
+                Ketuk
+              </button>
+              <button
+                class="btn-outline"
+                style="margin-top: 16px"
+                onclick="resetTasbih()"
+              >
+                🔄 Reset
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ KALENDER ═══════════════ -->
+      <section class="section" id="section-kalender">
+        <div class="page-hero h-terracotta">
+          <h1>📅 Kalender Ramadhan</h1>
+          <p>1447H • 19 Februari — 19 Maret 2026 • Palembang</p>
+        </div>
+        <div class="container">
+          <div class="card cal-card">
+            <div class="cal-head">
+              <div class="cal-month">Ramadhan 1447 H</div>
+              <div class="cal-period">19 Februari — 19 Maret 2026</div>
+            </div>
+            <div class="cal-days-header">
+              <span>Min</span><span>Sen</span><span>Sel</span><span>Rab</span
+              ><span>Kam</span><span>Jum</span><span>Sab</span>
+            </div>
+            <div class="cal-grid" id="calGrid"></div>
+            <div class="cal-legend">
+              <span class="cl today-cl">■ Hari ini</span>
+              <span class="cl jumat-cl">■ Jumat</span>
+              <span class="cl marked-cl">● Target ditandai</span>
+            </div>
+          </div>
+          <div
+            class="card cal-detail-card"
+            id="calDetail"
+            style="display: none"
+          >
+            <div class="cdc-head" id="calDetailHead"></div>
+            <div class="cdc-body" id="calDetailBody"></div>
+            <div class="cdc-jadwal" id="calDetailJadwal"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ ZAKAT ═══════════════ -->
+      <section class="section" id="section-zakat">
+        <div class="page-hero h-gold">
+          <h1>💰 Kalkulator Zakat</h1>
+          <p>Hitung zakat maal, fitrah, dan profesi dengan mudah</p>
+        </div>
+        <div class="container">
+          <div class="tab-bar">
+            <button
+              class="tab-btn active"
+              onclick="showTab('ztab','maal',this)"
+            >
+              💰 Maal
+            </button>
+            <button class="tab-btn" onclick="showTab('ztab','fitrah',this)">
+              🌾 Fitrah
+            </button>
+            <button class="tab-btn" onclick="showTab('ztab','profesi',this)">
+              💼 Profesi
+            </button>
+          </div>
+          <div id="ztab-maal" class="tab-content active">
+            <div class="card zakat-card">
+              <div class="info-box">
+                ℹ️ Nisab = 85 gram emas. Kadar zakat maal =
+                <strong>2,5%</strong> dari harta yang sudah mencapai haul (1
+                tahun).
+              </div>
+              <label class="field-label">Total Harta (Rp)</label>
+              <input
+                type="number"
+                id="hartaInput"
+                class="text-input"
+                placeholder="Contoh: 150.000.000"
+                oninput="hitungZakat()"
+              />
+              <label class="field-label">Harga Emas per Gram (Rp)</label>
+              <input
+                type="number"
+                id="emasInput"
+                class="text-input"
+                value="1600000"
+                oninput="hitungZakat()"
+              />
+              <div class="zakat-result" id="zakatResult" style="display: none">
+                <div class="zr-row">
+                  <span>Nisab (85gr emas)</span><span id="nisabVal">—</span>
+                </div>
+                <div class="zr-row">
+                  <span>Harta Anda</span><span id="hartaVal">—</span>
+                </div>
+                <div class="zr-row">
+                  <span>Status</span><span id="zakatStatus">—</span>
+                </div>
+                <div class="zr-row zr-highlight">
+                  <span>💰 Wajib Dibayar</span><span id="zakatAmount">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="ztab-fitrah" class="tab-content">
+            <div class="card zakat-card">
+              <div class="info-box">
+                ℹ️ Zakat fitrah = <strong>2,5 kg beras</strong> per jiwa,
+                dibayarkan sebelum sholat Idul Fitri.
+              </div>
+              <label class="field-label">Jumlah Jiwa</label>
+              <input
+                type="number"
+                id="jiwaInput"
+                class="text-input"
+                value="4"
+                oninput="hitungFitrah()"
+              />
+              <label class="field-label">Harga Beras per kg (Rp)</label>
+              <input
+                type="number"
+                id="berasInput"
+                class="text-input"
+                value="16000"
+                oninput="hitungFitrah()"
+              />
+              <div class="zakat-result" id="fitrahResult">
+                <div class="zr-row">
+                  <span>Kewajiban</span><span>2,5 kg/jiwa</span>
+                </div>
+                <div class="zr-row">
+                  <span>Total Beras</span><span id="fitrahBeras">10 kg</span>
+                </div>
+                <div class="zr-row zr-highlight">
+                  <span>🌾 Total Uang</span><span id="fitrahAmount">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="ztab-profesi" class="tab-content">
+            <div class="card zakat-card">
+              <div class="info-box">
+                ℹ️ Zakat profesi = <strong>2,5%</strong> dari penghasilan bersih
+                jika telah mencapai nisab.
+              </div>
+              <label class="field-label">Penghasilan per Bulan (Rp)</label>
+              <input
+                type="number"
+                id="gajiInput"
+                class="text-input"
+                placeholder="Contoh: 10.000.000"
+                oninput="hitungProfesi()"
+              />
+              <label class="field-label">Pengeluaran Pokok (Rp)</label>
+              <input
+                type="number"
+                id="pengeluaranInput"
+                class="text-input"
+                placeholder="Contoh: 4.000.000"
+                oninput="hitungProfesi()"
+              />
+              <div
+                class="zakat-result"
+                id="profesiResult"
+                style="display: none"
+              >
+                <div class="zr-row">
+                  <span>Penghasilan Bersih</span><span id="bersihVal">—</span>
+                </div>
+                <div class="zr-row">
+                  <span>Nisab Profesi</span
+                  ><span id="nisabProfesi">~Rp 8.320.000</span>
+                </div>
+                <div class="zr-row">
+                  <span>Status</span><span id="profesiStatus">—</span>
+                </div>
+                <div class="zr-row zr-highlight">
+                  <span>💼 Zakat Profesi</span><span id="profesiAmount">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ MENU ═══════════════ -->
+      <section class="section" id="section-menu">
+        <div class="page-hero h-peach">
+          <h1>🍽 Menu Sahur & Buka</h1>
+          <p>Inspirasi menu sehat & lezat untuk ibadah puasa optimal</p>
+        </div>
+        <div class="container">
+          <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterMenu('all',this)">
+              🍴 Semua
+            </button>
+            <button class="filter-btn" onclick="filterMenu('sahur',this)">
+              🌙 Sahur
+            </button>
+            <button class="filter-btn" onclick="filterMenu('buka',this)">
+              🌅 Buka Puasa
+            </button>
+            <button class="filter-btn" onclick="filterMenu('takjil',this)">
+              🍮 Takjil
+            </button>
+            <button class="filter-btn" onclick="filterMenu('sehat',this)">
+              🥗 Sehat
+            </button>
+          </div>
+          <div class="menu-grid" id="menuGrid"></div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ KAJIAN ═══════════════ -->
+      <section class="section" id="section-kajian">
+        <div class="page-hero h-cream">
+          <h1>📚 Kajian & Artikel</h1>
+          <p>Ilmu dan inspirasi untuk menghidupkan bulan Ramadhan</p>
+        </div>
+        <div class="container">
+          <div class="filter-bar">
+            <button
+              class="filter-btn active"
+              onclick="filterArtikel('all',this)"
+            >
+              Semua
+            </button>
+            <button class="filter-btn" onclick="filterArtikel('ibadah',this)">
+              Ibadah
+            </button>
+            <button class="filter-btn" onclick="filterArtikel('quran',this)">
+              Al-Qur'an
+            </button>
+            <button class="filter-btn" onclick="filterArtikel('fiqih',this)">
+              Fiqih
+            </button>
+            <button class="filter-btn" onclick="filterArtikel('motivasi',this)">
+              Motivasi
+            </button>
+          </div>
+          <div class="artikel-grid" id="artikelList"></div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ CATATAN ═══════════════ -->
+      <section class="section" id="section-catatan">
+        <div class="page-hero h-terracotta">
+          <h1>📝 Catatan Harian</h1>
+          <p>Jurnal refleksi ibadah Ramadhan 1447H-mu</p>
+        </div>
+        <div class="container">
+          <div class="card catatan-editor">
+            <div class="ce-header">
+              <div class="ce-date" id="editorDate"></div>
+              <div class="ce-mood">
+                <span class="mood-label">Mood:</span>
+                <span class="mood-btn" onclick="setMood('😊',this)">😊</span>
+                <span class="mood-btn" onclick="setMood('😌',this)">😌</span>
+                <span class="mood-btn" onclick="setMood('🤲',this)">🤲</span>
+                <span class="mood-btn" onclick="setMood('😔',this)">😔</span>
+                <span class="mood-btn" onclick="setMood('💪',this)">💪</span>
+              </div>
+            </div>
+            <textarea
+              id="catatanInput"
+              class="textarea-input"
+              placeholder="Tulis refleksi, rasa syukur, doa, atau hal yang ingin kamu ingat dari hari ini..."
+            ></textarea>
+            <div class="ce-footer">
+              <span class="char-count" id="charCount">0 karakter</span>
+              <button class="btn-primary" onclick="saveCatatan()">
+                💾 Simpan
+              </button>
+            </div>
+          </div>
+          <div class="catatan-stats">
+            <div class="cst-card">
+              <div class="cst-num" id="cst-total">0</div>
+              <div class="cst-lbl">Total</div>
+            </div>
+            <div class="cst-card">
+              <div class="cst-num" id="cst-week">0</div>
+              <div class="cst-lbl">Minggu ini</div>
+            </div>
+            <div class="cst-card">
+              <div class="cst-num" id="cst-streak">0</div>
+              <div class="cst-lbl">Streak</div>
+            </div>
+          </div>
+          <div class="search-wrap">
+            <input
+              type="text"
+              id="catatanSearch"
+              class="text-input"
+              placeholder="🔍 Cari catatan..."
+              oninput="searchCatatan()"
+            />
+          </div>
+          <h2 class="sec-title">Riwayat Catatan</h2>
+          <div id="catatanList"></div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ STATISTIK ═══════════════ -->
+      <section class="section" id="section-statistik">
+        <div class="page-hero h-gold">
+          <h1>📊 Statistik Ibadah</h1>
+          <p>Pantau perjalanan ibadah Ramadhan 1447H-mu di Palembang</p>
+        </div>
+        <div class="container">
+          <div class="stat-grid-4">
+            <div class="stat-card tc-card">
+              <div class="sc-icon">🕌</div>
+              <div class="sc-val" id="stat-sholat">0</div>
+              <div class="sc-lbl">Sholat Hari Ini</div>
+              <div class="sc-sub">dari 5 waktu</div>
+            </div>
+            <div class="stat-card gold-card">
+              <div class="sc-icon">📖</div>
+              <div class="sc-val" id="stat-juz">0</div>
+              <div class="sc-lbl">Juz Selesai</div>
+              <div class="sc-sub">dari 30 juz</div>
+            </div>
+            <div class="stat-card peach-card">
+              <div class="sc-icon">🎯</div>
+              <div class="sc-val" id="stat-target">0%</div>
+              <div class="sc-lbl">Target Hari Ini</div>
+              <div class="sc-sub">pencapaian</div>
+            </div>
+            <div class="stat-card sand-card">
+              <div class="sc-icon">📝</div>
+              <div class="sc-val" id="stat-catatan">0</div>
+              <div class="sc-lbl">Catatan</div>
+              <div class="sc-sub">refleksi tersimpan</div>
+            </div>
+          </div>
+          <h2 class="sec-title">📈 Chart Progress Mingguan</h2>
+          <div class="card">
+            <div class="weekly-chart" id="weeklyChart"></div>
+            <div class="chart-legend">
+              <span>🟧 Sholat</span><span>🟨 Tilawah</span
+              ><span>🟥 Target</span>
+            </div>
+          </div>
+          <h2 class="sec-title">📖 Progress Khatam Al-Qur'an</h2>
+          <div class="card khatam-card">
+            <div class="khatam-inner">
+              <svg class="khatam-svg" viewBox="0 0 140 140">
+                <circle class="ks-bg" cx="70" cy="70" r="55" />
+                <circle
+                  class="ks-fill"
+                  id="khatamFill"
+                  cx="70"
+                  cy="70"
+                  r="55"
+                  stroke-dasharray="0 345.4"
+                  stroke-dashoffset="86.35"
+                />
+                <text
+                  class="ks-pct"
+                  x="70"
+                  y="66"
+                  text-anchor="middle"
+                  id="khatamPct"
+                >
+                  0%
+                </text>
+                <text class="ks-sub" x="70" y="84" text-anchor="middle">
+                  Selesai
+                </text>
+              </svg>
+              <div class="khatam-info">
+                <div class="ki-row">
+                  <span>Juz selesai</span><strong id="ki-done">0 / 30</strong>
+                </div>
+                <div class="ki-row">
+                  <span>Tersisa</span><strong id="ki-left">30 juz</strong>
+                </div>
+                <div class="ki-row">
+                  <span>Estimasi khatam</span><strong id="ki-est">—</strong>
+                </div>
+                <div class="ki-row">
+                  <span>Hari Ramadhan ke-</span><strong id="ki-hari">1</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+          <h2 class="sec-title">📋 Ringkasan Lengkap</h2>
+          <div class="card">
+            <div class="summary-rows" id="summaryTable"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="toast" id="toast"></div>
+
+    <script>
+      // ════════════════════════════════════════
+      // RAMADHAN 1447H — DATA & LOGIC
+      // ════════════════════════════════════════
+
+      // IMSAKIYAH PALEMBANG 2026 — Sesuai Kemenag RI
+      // Format: [Imsak, Subuh, Terbit, Dhuha, Dzuhur, Ashar, Maghrib, Isya]
+      const IMSAKIYAH = [
+        [
+          "04:44",
+          "04:54",
+          "06:05",
+          "06:29",
+          "12:18",
+          "15:32",
+          "18:23",
+          "19:32",
+        ], // 1 - Kam 19 Feb
+        [
+          "04:44",
+          "04:54",
+          "06:05",
+          "06:29",
+          "12:18",
+          "15:31",
+          "18:23",
+          "19:32",
+        ], // 2 - Jum 20 Feb
+        [
+          "04:43",
+          "04:53",
+          "06:04",
+          "06:28",
+          "12:18",
+          "15:31",
+          "18:23",
+          "19:32",
+        ], // 3 - Sab 21 Feb
+        [
+          "04:43",
+          "04:53",
+          "06:04",
+          "06:28",
+          "12:17",
+          "15:30",
+          "18:23",
+          "19:31",
+        ], // 4 - Min 22 Feb
+        [
+          "04:43",
+          "04:53",
+          "06:03",
+          "06:27",
+          "12:17",
+          "15:29",
+          "18:22",
+          "19:31",
+        ], // 5 - Sen 23 Feb
+        [
+          "04:42",
+          "04:52",
+          "06:03",
+          "06:27",
+          "12:17",
+          "15:28",
+          "18:22",
+          "19:31",
+        ], // 6 - Sel 24 Feb
+        [
+          "04:42",
+          "04:52",
+          "06:02",
+          "06:26",
+          "12:17",
+          "15:27",
+          "18:22",
+          "19:30",
+        ], // 7 - Rab 25 Feb
+        [
+          "04:42",
+          "04:52",
+          "06:02",
+          "06:26",
+          "12:16",
+          "15:26",
+          "18:22",
+          "19:30",
+        ], // 8 - Kam 26 Feb
+        [
+          "04:41",
+          "04:51",
+          "06:01",
+          "06:25",
+          "12:16",
+          "15:25",
+          "18:21",
+          "19:30",
+        ], // 9 - Jum 27 Feb
+        [
+          "04:41",
+          "04:51",
+          "06:01",
+          "06:25",
+          "12:16",
+          "15:24",
+          "18:21",
+          "19:29",
+        ], // 10 - Sab 28 Feb
+        [
+          "04:41",
+          "04:51",
+          "06:00",
+          "06:24",
+          "12:16",
+          "15:23",
+          "18:21",
+          "19:29",
+        ], // 11 - Min 1 Mar
+        [
+          "04:40",
+          "04:50",
+          "06:00",
+          "06:24",
+          "12:15",
+          "15:22",
+          "18:20",
+          "19:29",
+        ], // 12 - Sen 2 Mar
+        [
+          "04:40",
+          "04:50",
+          "05:59",
+          "06:23",
+          "12:15",
+          "15:21",
+          "18:20",
+          "19:28",
+        ], // 13 - Sel 3 Mar
+        [
+          "04:39",
+          "04:49",
+          "05:59",
+          "06:23",
+          "12:15",
+          "15:20",
+          "18:19",
+          "19:28",
+        ], // 14 - Rab 4 Mar
+        [
+          "04:39",
+          "04:49",
+          "05:58",
+          "06:22",
+          "12:14",
+          "15:19",
+          "18:19",
+          "19:27",
+        ], // 15 - Kam 5 Mar
+        [
+          "04:38",
+          "04:48",
+          "05:58",
+          "06:22",
+          "12:14",
+          "15:18",
+          "18:19",
+          "19:27",
+        ], // 16 - Jum 6 Mar
+        [
+          "04:38",
+          "04:48",
+          "05:57",
+          "06:21",
+          "12:14",
+          "15:17",
+          "18:18",
+          "19:26",
+        ], // 17 - Sab 7 Mar
+        [
+          "04:38",
+          "04:48",
+          "05:57",
+          "06:21",
+          "12:13",
+          "15:16",
+          "18:18",
+          "19:26",
+        ], // 18 - Min 8 Mar
+        [
+          "04:37",
+          "04:47",
+          "05:56",
+          "06:20",
+          "12:13",
+          "15:15",
+          "18:17",
+          "19:25",
+        ], // 19 - Sen 9 Mar
+        [
+          "04:37",
+          "04:47",
+          "05:56",
+          "06:20",
+          "12:12",
+          "15:14",
+          "18:17",
+          "19:25",
+        ], // 20 - Sel 10 Mar
+        [
+          "04:36",
+          "04:46",
+          "05:55",
+          "06:19",
+          "12:12",
+          "15:13",
+          "18:16",
+          "19:24",
+        ], // 21 - Rab 11 Mar
+        [
+          "04:36",
+          "04:46",
+          "05:55",
+          "06:19",
+          "12:11",
+          "15:12",
+          "18:16",
+          "19:24",
+        ], // 22 - Kam 12 Mar
+        [
+          "04:35",
+          "04:45",
+          "05:54",
+          "06:18",
+          "12:11",
+          "15:11",
+          "18:15",
+          "19:23",
+        ], // 23 - Jum 13 Mar
+        [
+          "04:35",
+          "04:45",
+          "05:54",
+          "06:18",
+          "12:10",
+          "15:10",
+          "18:15",
+          "19:22",
+        ], // 24 - Sab 14 Mar
+        [
+          "04:34",
+          "04:44",
+          "05:53",
+          "06:17",
+          "12:10",
+          "15:09",
+          "18:14",
+          "19:22",
+        ], // 25 - Min 15 Mar
+        [
+          "04:34",
+          "04:44",
+          "05:53",
+          "06:17",
+          "12:09",
+          "15:08",
+          "18:14",
+          "19:21",
+        ], // 26 - Sen 16 Mar
+        [
+          "04:33",
+          "04:43",
+          "05:52",
+          "06:16",
+          "12:09",
+          "15:07",
+          "18:13",
+          "19:21",
+        ], // 27 - Sel 17 Mar
+        [
+          "04:33",
+          "04:43",
+          "05:52",
+          "06:16",
+          "12:08",
+          "15:06",
+          "18:13",
+          "19:20",
+        ], // 28 - Rab 18 Mar
+        [
+          "04:32",
+          "04:42",
+          "05:51",
+          "06:15",
+          "12:08",
+          "15:05",
+          "18:12",
+          "19:20",
+        ], // 29 - Kam 19 Mar
+        [
+          "04:32",
+          "04:42",
+          "05:51",
+          "06:15",
+          "12:07",
+          "15:04",
+          "18:12",
+          "19:19",
+        ], // 30 - Jum 20 Mar
+      ];
+
+      // Index: 0=Imsak, 1=Subuh, 2=Terbit, 3=Dhuha, 4=Dzuhur, 5=Ashar, 6=Maghrib, 7=Isya
+      const SHOLAT_DISPLAY = [
+        { name: "Subuh", idx: 1, icon: "🌅" },
+        { name: "Dzuhur", idx: 4, icon: "☀️" },
+        { name: "Ashar", idx: 5, icon: "🌤" },
+        { name: "Maghrib", idx: 6, icon: "🌇" },
+        { name: "Isya", idx: 7, icon: "🌙" },
+      ];
+
+      const HARI_NAMA = [
+        "Minggu",
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+      ];
+      const BULAN_NAMA = [
+        "Januari",
+        "Februari",
+        "Maret",
+        "April",
+        "Mei",
+        "Juni",
+        "Juli",
+        "Agustus",
+        "September",
+        "Oktober",
+        "November",
+        "Desember",
+      ];
+      const RAMADHAN_START = new Date(2026, 1, 19);
+
+      const QUOTES = [
+        {
+          text: "Barangsiapa berpuasa Ramadhan karena iman dan mengharap pahala, diampuni dosa-dosanya yang telah lalu.",
+          source: "HR. Bukhari & Muslim",
+        },
+        {
+          text: "Puasa adalah perisai. Ketika salah seorang dari kalian berpuasa, janganlah ia berkata kotor dan jangan bertindak bodoh.",
+          source: "HR. Bukhari & Muslim",
+        },
+        {
+          text: "Di surga ada pintu bernama Rayyan. Orang-orang yang berpuasa akan masuk dari pintu tersebut pada hari kiamat.",
+          source: "HR. Bukhari & Muslim",
+        },
+        {
+          text: "Ada tiga orang yang doanya tidak tertolak: imam yang adil, orang yang berpuasa hingga berbuka, dan doa orang yang dizalimi.",
+          source: "HR. Tirmidzi",
+        },
+        {
+          text: "Ramadhan adalah bulan yang permulaannya rahmat, pertengahannya ampunan, dan akhirnya pembebasan dari api neraka.",
+          source: "HR. Ibnu Khuzaimah",
+        },
+        {
+          text: "Sesungguhnya Allah dan para malaikat bershalawat atas orang-orang yang makan sahur.",
+          source: "HR. Ahmad",
+        },
+        {
+          text: "Setiap amal anak Adam untuknya sendiri kecuali puasa, sesungguhnya puasa itu untuk-Ku dan Aku yang membalasnya.",
+          source: "HR. Bukhari",
+        },
+      ];
+
+      const TIPS = [
+        "Awali sahur dengan niat tulus. Jangan tinggalkan makan sahur meski hanya seteguk air — itu sunnah penuh berkah.",
+        "Perbanyak tilawah Al-Qur'an setelah subuh. Waktu ini paling tenang dan berkah untuk menyentuh kalam Allah.",
+        "Berbuka dengan kurma ganjil dan air putih sesuai sunnah, lalu sholat Maghrib sebelum makan berat.",
+        "Manfaatkan sepertiga malam untuk tahajud dan bermunajat. Allah turun ke langit dunia dan mengijabah doa.",
+        "Sedekah di bulan Ramadhan pahalanya berlipat seperti berinfak di jalan Allah. Carilah cara berbagi setiap hari.",
+        "Jaga lisan dari kata sia-sia, ghibah, dan perdebatan. Puasa bukan hanya menahan lapar dan dahaga.",
+        "Kerjakan sholat tarawih dengan khusyuk. Lebih baik sedikit tapi khusyuk daripada banyak tapi tergesa.",
+        "Perbanyak istighfar dan dzikir di waktu sahur — waktu yang paling mustajab untuk berdoa.",
+        "Buat target ibadah harian yang realistis. Istiqomah lebih baik daripada amalan besar namun tak konsisten.",
+        "Di 10 malam terakhir, carilah Lailatul Qadar dengan memperbanyak ibadah. Malam 1000 bulan menanti.",
+      ];
+
+      const TARGETS_DATA = [
+        { id: "subuh", icon: "🌅", name: "Sholat Subuh", cat: "sholat" },
+        { id: "dzuhur", icon: "☀️", name: "Sholat Dzuhur", cat: "sholat" },
+        { id: "ashar", icon: "🌤", name: "Sholat Ashar", cat: "sholat" },
+        { id: "maghrib", icon: "🌇", name: "Sholat Maghrib", cat: "sholat" },
+        { id: "isya", icon: "🌙", name: "Sholat Isya", cat: "sholat" },
+        { id: "tarawih", icon: "🕌", name: "Sholat Tarawih", cat: "sholat" },
+        { id: "tilawah", icon: "📖", name: "Tilawah 1 Juz", cat: "quran" },
+        { id: "sedekah", icon: "💝", name: "Sedekah", cat: "amal" },
+        { id: "dzikir", icon: "📿", name: "Dzikir Pagi-Sore", cat: "dzikir" },
+        { id: "dhuha", icon: "🌄", name: "Sholat Dhuha", cat: "sunnah" },
+      ];
+
+      // DOA LENGKAP
+      const DUAS = [
+        {
+          tag: "Buka Puasa",
+          title: "Doa Berbuka Puasa",
+          arabic:
+            "اللَّهُمَّ لَكَ صُمْتُ وَبِكَ آمَنْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ",
+          latin:
+            "Allahumma laka shumtu wa bika aamantu wa 'ala rizqika aftartu",
+          arti: "Ya Allah, untuk-Mu aku berpuasa, kepada-Mu aku beriman, dan dengan rezeki-Mu aku berbuka.",
+        },
+        {
+          tag: "Niat Puasa",
+          title: "Niat Puasa Ramadhan",
+          arabic:
+            "نَوَيْتُ صَوْمَ غَدٍ عَنْ أَدَاءِ فَرْضِ شَهْرِ رَمَضَانَ هَذِهِ السَّنَةِ لِلَّهِ تَعَالَى",
+          latin:
+            "Nawaitu shauma ghadin 'an adaa'i fardhi syahri ramadhaana haadzihis sanati lillaahi ta'aalaa",
+          arti: "Saya niat berpuasa esok hari untuk menunaikan kewajiban bulan Ramadhan tahun ini karena Allah Ta'ala.",
+        },
+        {
+          tag: "Lailatul Qadar",
+          title: "Doa Lailatul Qadar",
+          arabic: "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+          latin: "Allahumma innaka 'afuwwun tuhibbul 'afwa fa'fu 'anni",
+          arti: "Ya Allah, sesungguhnya Engkau Maha Pemaaf dan mencintai pemaafan, maka maafkanlah aku.",
+        },
+        {
+          tag: "Mohon Ampun",
+          title: "Sayyidul Istighfar",
+          arabic:
+            "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ",
+          latin:
+            "Allahumma anta rabbi la ilaha illa anta, khalaqtani wa ana 'abduka...",
+          arti: "Ya Allah Engkau adalah Tuhanku, tiada Tuhan selain Engkau, Engkau yang menciptakanku dan aku adalah hamba-Mu.",
+        },
+        {
+          tag: "Sahur",
+          title: "Doa Makan Sahur",
+          arabic:
+            "بِسْمِ اللهِ وَبَرَكَتِهِ اللَّهُمَّ بَارِكْ لَنَا فِيمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ",
+          latin:
+            "Bismillahi wa barakatih, Allahumma barik lana fiima razaqtana wa qina 'adzaban naar",
+          arti: "Dengan nama Allah dan keberkahan-Nya. Ya Allah berkahilah kami dalam rizki yang Engkau berikan kepada kami dan jauhkanlah kami dari siksa neraka.",
+        },
+        {
+          tag: "Qunut Subuh",
+          title: "Doa Qunut Shubuh",
+          arabic:
+            "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ وَعَافِنِي فِيمَنْ عَافَيْتَ",
+          latin:
+            "Allahummah dinii fiiman hadait, wa 'aafinii fiiman 'aafait...",
+          arti: "Ya Allah, berilah aku petunjuk seperti orang-orang yang telah Engkau beri petunjuk, dan sehatkanlah aku seperti orang-orang yang telah Engkau sehatkan.",
+        },
+        {
+          tag: "Akhir Ramadhan",
+          title: "Doa Menutup Ramadhan",
+          arabic:
+            "اللَّهُمَّ تَقَبَّلْ مِنَّا صِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا",
+          latin:
+            "Allahumma taqabbal minna shiyamana wa qiyamana wa ruku'ana wa sujudana",
+          arti: "Ya Allah, terimalah dari kami puasa kami, sholat malam kami, ruku' kami, dan sujud kami.",
+        },
+        {
+          tag: "Masuk Masjid",
+          title: "Doa Masuk Masjid",
+          arabic: "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+          latin: "Allahumma iftah lii abwaba rahmatik",
+          arti: "Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu.",
+        },
+      ];
+
+      // DZIKIR LENGKAP
+      const DZIKIR_LIST = [
+        {
+          tag: "Pagi",
+          title: "Dzikir Subhanallah",
+          arabic: "سُبْحَانَ اللهِ وَبِحَمْدِهِ سُبْحَانَ اللهِ الْعَظِيمِ",
+          latin: "SubhanAllahi wa bihamdihi, SubhanAllahil 'azhim",
+          arti: "Maha Suci Allah dan segala puji bagi-Nya, Maha Suci Allah Yang Maha Agung. (100x pagi & sore)",
+        },
+        {
+          tag: "Perlindungan",
+          title: "Dzikir Pagi — Bismillah",
+          arabic:
+            "بِسْمِ اللهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+          latin:
+            "Bismillaahil-ladzii laa yadhurru ma'asmihi syai'un fil ardhi wa laa fis-samaa'",
+          arti: "Dengan nama Allah yang bersama nama-Nya tidak ada sesuatu pun yang membahayakan di bumi maupun langit. (3x)",
+        },
+        {
+          tag: "Sore",
+          title: "Ayat Kursi",
+          arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+          latin: "Allaahu laa ilaaha illaa huwal hayyul qayyuum...",
+          arti: "Ayat Kursi — dibaca setelah setiap sholat fardhu dan sebelum tidur.",
+        },
+        {
+          tag: "Malam",
+          title: "Al-Ikhlas, Al-Falaq, An-Nas",
+          arabic: "قُلْ هُوَ اللهُ أَحَدٌ",
+          latin: "Qul huwallahu ahad...",
+          arti: "Dibaca 3x setiap pagi dan sore. Mencukupi segala sesuatu. Juga dibaca sebelum tidur sambil mengusap seluruh tubuh.",
+        },
+        {
+          tag: "Setelah Sholat",
+          title: "Tasbih, Tahmid, Takbir",
+          arabic: "سُبْحَانَ اللهِ ۳۳ • الْحَمْدُ لِلهِ ۳۳ • اللهُ أَكْبَرُ ۳۳",
+          latin: "SubhanAllah 33x, Alhamdulillah 33x, Allahu Akbar 33x",
+          arti: "Dibaca setelah selesai sholat fardhu. Melengkapi hitungan dengan La ilaha illallah wahdahu la syarika lah...",
+        },
+        {
+          tag: "Istighfar",
+          title: "Istighfar 100x",
+          arabic:
+            "أَسْتَغْفِرُ اللهَ الْعَظِيمَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ",
+          latin:
+            "Astaghfirullahal 'azhiiim, alladzii laa ilaaha illaa huu, al-hayyul qayyuumu wa atuubu ilaih",
+          arti: "Aku memohon ampun kepada Allah Yang Maha Agung, yang tiada Tuhan selain Dia, Yang Maha Hidup lagi terus mengurus makhluk-Nya, dan aku bertaubat kepada-Nya.",
+        },
+        {
+          tag: "Tasbih",
+          title: "Wirid Tasbih Fatimah",
+          arabic: "سُبْحَانَ اللهِ ۳۳ • الْحَمْدُ لِلهِ ۳۳ • اللهُ أَكْبَرُ ۳۴",
+          latin: "SubhanAllah 33x, Alhamdulillah 33x, Allahu Akbar 34x",
+          arti: "Wirid yang diajarkan Nabi ﷺ kepada Fatimah Az-Zahra. Dibaca sebelum tidur sebagai pengganti pembantu rumah.",
+        },
+        {
+          tag: "Hasbunallah",
+          title: "Dzikir Tawakkal",
+          arabic: "حَسْبُنَا اللهُ وَنِعْمَ الْوَكِيلُ",
+          latin: "Hasbunallahu wa ni'mal wakiil",
+          arti: "Cukuplah Allah bagi kami dan Dia sebaik-baik pelindung. Dibaca saat menghadapi kesulitan dan musibah.",
+        },
+      ];
+
+      // MENU DATA LENGKAP
+      const MENUS_DATA = [
+        // SAHUR
+        {
+          type: "sahur",
+          cat: "sahur",
+          emoji: "🍳",
+          name: "Nasi Goreng Kampung",
+          desc: "Nasi goreng dengan telur ceplok, bawang merah, kecap manis, dan sayuran segar. Mudah dibuat dan mengenyangkan.",
+          kal: "450 kkal",
+        },
+        {
+          type: "sahur",
+          cat: "sehat",
+          emoji: "🥣",
+          name: "Oatmeal Kurma Madu",
+          desc: "Sumber energi lambat rilis. Oat instant + susu hangat + 3 kurma + 1 sdm madu. Tahan lapar hingga sore.",
+          kal: "320 kkal",
+        },
+        {
+          type: "sahur",
+          cat: "sahur",
+          emoji: "🍚",
+          name: "Bubur Ayam Palembang",
+          desc: "Bubur hangat dengan ayam suwir, jahe iris, daun bawang, dan kerupuk. Ringan di lambung dan bergizi.",
+          kal: "280 kkal",
+        },
+        {
+          type: "sahur",
+          cat: "sehat",
+          emoji: "🥑",
+          name: "Roti Gandum Alpukat",
+          desc: "2 lembar roti gandum + alpukat tumbuk + telur rebus. Lemak baik untuk kenyang lebih lama.",
+          kal: "380 kkal",
+        },
+        {
+          type: "sahur",
+          cat: "sahur",
+          emoji: "🥚",
+          name: "Telur Dadar Tempe",
+          desc: "Protein nabati dan hewani lengkap. Tempe goreng bumbu + telur dadar + tumis kangkung.",
+          kal: "310 kkal",
+        },
+        {
+          type: "sahur",
+          cat: "sehat",
+          emoji: "🥗",
+          name: "Salad Telur Rebus",
+          desc: "Selada, tomat, mentimun, telur rebus, disiram olive oil dan perasan lemon. Segar dan bergizi.",
+          kal: "250 kkal",
+        },
+        {
+          type: "sahur",
+          cat: "sahur",
+          emoji: "🍜",
+          name: "Mie Goreng Sayur",
+          desc: "Mie telur dengan wortel, sawi, jagung muda, dan bumbu sederhana. Cepat dan praktis untuk sahur.",
+          kal: "420 kkal",
+        },
+        {
+          type: "sahur",
+          cat: "sahur",
+          emoji: "🍲",
+          name: "Sup Ayam Jahe",
+          desc: "Sup hangat ayam kampung dengan jahe, wortel, buncis. Baik untuk tubuh dan menjaga energi seharian.",
+          kal: "290 kkal",
+        },
+        {
+          type: "sahur",
+          cat: "sehat",
+          emoji: "🧆",
+          name: "Sandwich Tuna Keju",
+          desc: "Roti gandum isi tuna, keju slice, selada, tomat. Kaya protein dan mudah disiapkan.",
+          kal: "350 kkal",
+        },
+
+        // BUKA & TAKJIL
+        {
+          type: "buka",
+          cat: "takjil",
+          emoji: "🌴",
+          name: "Kurma + Air Putih",
+          desc: "Sunnah Nabi ﷺ berbuka dengan kurma ganjil dan air putih. Gula alami yang cepat diserap tubuh.",
+          kal: "90 kkal",
+        },
+        {
+          type: "buka",
+          cat: "takjil",
+          emoji: "🍮",
+          name: "Kolak Pisang Palembang",
+          desc: "Kolak khas Palembang dengan santan segar, pisang kepok, ubi, dan gula merah. Hangat dan melegakan.",
+          kal: "220 kkal",
+        },
+        {
+          type: "buka",
+          cat: "takjil",
+          emoji: "🥤",
+          name: "Es Kelapa Muda Selasih",
+          desc: "Kelapa muda segar dengan biji selasih, sirup rose, dan es batu. Menghidrasi tubuh setelah puasa.",
+          kal: "150 kkal",
+        },
+        {
+          type: "buka",
+          cat: "takjil",
+          emoji: "🍹",
+          name: "Jus Bit Wortel Jahe",
+          desc: "Detoks alami — bit, wortel, jahe, dan lemon. Kaya antioksidan untuk memulihkan energi.",
+          kal: "120 kkal",
+        },
+        {
+          type: "buka",
+          cat: "takjil",
+          emoji: "🍨",
+          name: "Es Campur Palembang",
+          desc: "Es campur khas Palembang isi cendol, nata de coco, kolang-kaling, dan sirup merah. Sangat segar!",
+          kal: "200 kkal",
+        },
+        {
+          type: "buka",
+          cat: "takjil",
+          emoji: "🧁",
+          name: "Onde-onde Wijen",
+          desc: "Kue tradisional bulat berisi kacang hijau. Manis gurih, cocok untuk takjil bersama keluarga.",
+          kal: "160 kkal",
+        },
+        {
+          type: "buka",
+          cat: "takjil",
+          emoji: "🍌",
+          name: "Pisang Goreng Madu",
+          desc: "Pisang kepok goreng tepung renyah, disajikan dengan siraman madu dan taburan wijen.",
+          kal: "180 kkal",
+        },
+
+        // MAKAN MALAM / BUKA UTAMA
+        {
+          type: "buka",
+          cat: "buka",
+          emoji: "🍜",
+          name: "Pindang Patin Palembang",
+          desc: "Kuliner khas Palembang. Kuah asam segar dari ikan patin segar, tomat, dan rempah nusantara.",
+          kal: "350 kkal",
+        },
+        {
+          type: "buka",
+          cat: "buka",
+          emoji: "🍛",
+          name: "Nasi Minyak Palembang",
+          desc: "Nasi berbumbu rempah khas Palembang disajikan dengan ayam goreng, acar, dan sambal.",
+          kal: "520 kkal",
+        },
+        {
+          type: "buka",
+          cat: "buka",
+          emoji: "🥘",
+          name: "Gulai Kambing",
+          desc: "Gulai kambing kaya rempah — kunyit, lengkuas, serai, dan santan. Cocok untuk makan malam buka.",
+          kal: "480 kkal",
+        },
+        {
+          type: "buka",
+          cat: "sehat",
+          emoji: "🥗",
+          name: "Salad Buah Yogurt",
+          desc: "Pepaya, semangka, melon, mangga, dan anggur disajikan dengan yogurt Greek dan madu.",
+          kal: "180 kkal",
+        },
+        {
+          type: "buka",
+          cat: "buka",
+          emoji: "🫕",
+          name: "Soto Ayam Kuning",
+          desc: "Soto kuah kuning bening dengan ayam kampung, soun, kentang, telur, dan taburan bawang goreng.",
+          kal: "320 kkal",
+        },
+        {
+          type: "buka",
+          cat: "sehat",
+          emoji: "🐟",
+          name: "Ikan Bakar Bumbu Bali",
+          desc: "Ikan nila atau kerapu bakar dengan bumbu Bali pedas manis. Sumber protein sehat untuk keluarga.",
+          kal: "280 kkal",
+        },
+      ];
+
+      const ARTIKELS_DATA = [
+        {
+          cat: "ibadah",
+          emoji: "✨",
+          tag: "Keutamaan",
+          title: "10 Keistimewaan Bulan Ramadhan 1447H yang Wajib Kamu Ketahui",
+          snippet:
+            "Ramadhan bukan sekadar bulan puasa wajib. Di dalamnya tersimpan keistimewaan luar biasa yang tak ternilai...",
+          menit: "5 mnt baca",
+        },
+        {
+          cat: "ibadah",
+          emoji: "🌙",
+          tag: "Ibadah",
+          title: "Panduan Lengkap Sholat Tarawih: 8 atau 20 Rakaat?",
+          snippet:
+            "Perbedaan jumlah rakaat tarawih sering jadi perdebatan. Inilah dalil dan penjelasan lengkapnya...",
+          menit: "7 mnt baca",
+        },
+        {
+          cat: "quran",
+          emoji: "📖",
+          tag: "Al-Qur'an",
+          title: "Strategi Khatam Al-Qur'an 30 Hari di Bulan Ramadhan",
+          snippet:
+            "Dengan target 1 juz per hari dan teknik yang tepat, khatam Al-Qur'an bisa dicapai dengan nyaman...",
+          menit: "4 mnt baca",
+        },
+        {
+          cat: "fiqih",
+          emoji: "💰",
+          tag: "Fiqih",
+          title: "Hukum dan Cara Menghitung Zakat Fitrah yang Benar 2026",
+          snippet:
+            "Zakat fitrah 2026 di Palembang. Bagaimana cara menghitung, kapan waktu terbaik, dan siapa yang berhak...",
+          menit: "6 mnt baca",
+        },
+        {
+          cat: "motivasi",
+          emoji: "💝",
+          tag: "Motivasi",
+          title: "Mengapa Kita Harus Bersedekah Setiap Hari di Ramadhan?",
+          snippet:
+            "Pahala sedekah di Ramadhan berlipat seperti berinfak di jalan Allah. Ini rahasia spiritual di baliknya...",
+          menit: "3 mnt baca",
+        },
+        {
+          cat: "ibadah",
+          emoji: "🤲",
+          tag: "Doa",
+          title: "Waktu-Waktu Mustajab Berdoa di Bulan Ramadhan",
+          snippet:
+            "Ada momen emas di Ramadhan ketika doa lebih mudah dikabulkan. Jangan lewatkan waktu-waktu ini...",
+          menit: "5 mnt baca",
+        },
+        {
+          cat: "quran",
+          emoji: "🌿",
+          tag: "Dzikir",
+          title: "Amalan Dzikir Ringan Namun Berpahala Besar di Ramadhan",
+          snippet:
+            "Dzikir yang mudah diamalkan namun pahalanya besar di sisi Allah. Cocok diajarkan ke keluarga...",
+          menit: "4 mnt baca",
+        },
+        {
+          cat: "motivasi",
+          emoji: "⭐",
+          tag: "Lailatul Qadar",
+          title: "Tanda-Tanda Lailatul Qadar dan Cara Menyambutnya",
+          snippet:
+            "Malam yang lebih baik dari 1000 bulan ada di 10 malam terakhir Ramadhan. Inilah tanda-tanda dan amalannya...",
+          menit: "8 mnt baca",
+        },
+      ];
+
+      const QARIS = [
+        { id: "Alafasy_128kbps", name: "Mishary Alafasy" },
+        { id: "Minshawy_Murattal_128kbps", name: "Minshawi" },
+        { id: "Husary_128kbps", name: "Husary" },
+      ];
+
+      function getAyahUrl(qariId, surahNum, ayahNum) {
+        const s = String(surahNum).padStart(3, "0");
+        const a = String(ayahNum).padStart(3, "0");
+        return `https://everyayah.com/data/${qariId}/${s}${a}.mp3`;
+      }
+
+      const SURAHS = [
+        {
+          n: 1,
+          ar: "الفاتحة",
+          en: "Al-Fatihah",
+          juz: 1,
+          ayat: 7,
+          type: "Makkiyah",
+        },
+        {
+          n: 2,
+          ar: "البقرة",
+          en: "Al-Baqarah",
+          juz: 1,
+          ayat: 286,
+          type: "Madaniyah",
+        },
+        {
+          n: 3,
+          ar: "آل عمران",
+          en: "Ali Imran",
+          juz: 3,
+          ayat: 200,
+          type: "Madaniyah",
+        },
+        {
+          n: 4,
+          ar: "النساء",
+          en: "An-Nisa",
+          juz: 4,
+          ayat: 176,
+          type: "Madaniyah",
+        },
+        {
+          n: 5,
+          ar: "المائدة",
+          en: "Al-Maidah",
+          juz: 6,
+          ayat: 120,
+          type: "Madaniyah",
+        },
+        {
+          n: 6,
+          ar: "الأنعام",
+          en: "Al-Anam",
+          juz: 7,
+          ayat: 165,
+          type: "Makkiyah",
+        },
+        {
+          n: 7,
+          ar: "الأعراف",
+          en: "Al-Araf",
+          juz: 8,
+          ayat: 206,
+          type: "Makkiyah",
+        },
+        {
+          n: 8,
+          ar: "الأنفال",
+          en: "Al-Anfal",
+          juz: 9,
+          ayat: 75,
+          type: "Madaniyah",
+        },
+        {
+          n: 9,
+          ar: "التوبة",
+          en: "At-Tawbah",
+          juz: 10,
+          ayat: 129,
+          type: "Madaniyah",
+        },
+        {
+          n: 10,
+          ar: "يونس",
+          en: "Yunus",
+          juz: 11,
+          ayat: 109,
+          type: "Makkiyah",
+        },
+        { n: 11, ar: "هود", en: "Hud", juz: 11, ayat: 123, type: "Makkiyah" },
+        {
+          n: 12,
+          ar: "يوسف",
+          en: "Yusuf",
+          juz: 12,
+          ayat: 111,
+          type: "Makkiyah",
+        },
+        {
+          n: 13,
+          ar: "الرعد",
+          en: "Ar-Rad",
+          juz: 13,
+          ayat: 43,
+          type: "Madaniyah",
+        },
+        {
+          n: 14,
+          ar: "إبراهيم",
+          en: "Ibrahim",
+          juz: 13,
+          ayat: 52,
+          type: "Makkiyah",
+        },
+        {
+          n: 15,
+          ar: "الحجر",
+          en: "Al-Hijr",
+          juz: 14,
+          ayat: 99,
+          type: "Makkiyah",
+        },
+        {
+          n: 16,
+          ar: "النحل",
+          en: "An-Nahl",
+          juz: 14,
+          ayat: 128,
+          type: "Makkiyah",
+        },
+        {
+          n: 17,
+          ar: "الإسراء",
+          en: "Al-Isra",
+          juz: 15,
+          ayat: 111,
+          type: "Makkiyah",
+        },
+        {
+          n: 18,
+          ar: "الكهف",
+          en: "Al-Kahf",
+          juz: 15,
+          ayat: 110,
+          type: "Makkiyah",
+        },
+        {
+          n: 19,
+          ar: "مريم",
+          en: "Maryam",
+          juz: 16,
+          ayat: 98,
+          type: "Makkiyah",
+        },
+        { n: 20, ar: "طه", en: "Ta-Ha", juz: 16, ayat: 135, type: "Makkiyah" },
+        {
+          n: 21,
+          ar: "الأنبياء",
+          en: "Al-Anbiya",
+          juz: 17,
+          ayat: 112,
+          type: "Makkiyah",
+        },
+        {
+          n: 22,
+          ar: "الحج",
+          en: "Al-Hajj",
+          juz: 17,
+          ayat: 78,
+          type: "Madaniyah",
+        },
+        {
+          n: 23,
+          ar: "المؤمنون",
+          en: "Al-Muminun",
+          juz: 18,
+          ayat: 118,
+          type: "Makkiyah",
+        },
+        {
+          n: 24,
+          ar: "النور",
+          en: "An-Nur",
+          juz: 18,
+          ayat: 64,
+          type: "Madaniyah",
+        },
+        {
+          n: 25,
+          ar: "الفرقان",
+          en: "Al-Furqan",
+          juz: 18,
+          ayat: 77,
+          type: "Makkiyah",
+        },
+        {
+          n: 26,
+          ar: "الشعراء",
+          en: "Ash-Shuara",
+          juz: 19,
+          ayat: 227,
+          type: "Makkiyah",
+        },
+        {
+          n: 27,
+          ar: "النمل",
+          en: "An-Naml",
+          juz: 19,
+          ayat: 93,
+          type: "Makkiyah",
+        },
+        {
+          n: 28,
+          ar: "القصص",
+          en: "Al-Qasas",
+          juz: 20,
+          ayat: 88,
+          type: "Makkiyah",
+        },
+        {
+          n: 29,
+          ar: "العنكبوت",
+          en: "Al-Ankabut",
+          juz: 20,
+          ayat: 69,
+          type: "Makkiyah",
+        },
+        {
+          n: 30,
+          ar: "الروم",
+          en: "Ar-Rum",
+          juz: 21,
+          ayat: 60,
+          type: "Makkiyah",
+        },
+        {
+          n: 31,
+          ar: "لقمان",
+          en: "Luqman",
+          juz: 21,
+          ayat: 34,
+          type: "Makkiyah",
+        },
+        {
+          n: 32,
+          ar: "السجدة",
+          en: "As-Sajdah",
+          juz: 21,
+          ayat: 30,
+          type: "Makkiyah",
+        },
+        {
+          n: 33,
+          ar: "الأحزاب",
+          en: "Al-Ahzab",
+          juz: 21,
+          ayat: 73,
+          type: "Madaniyah",
+        },
+        { n: 34, ar: "سبأ", en: "Saba", juz: 22, ayat: 54, type: "Makkiyah" },
+        { n: 35, ar: "فاطر", en: "Fatir", juz: 22, ayat: 45, type: "Makkiyah" },
+        { n: 36, ar: "يس", en: "Ya-Sin", juz: 22, ayat: 83, type: "Makkiyah" },
+        {
+          n: 37,
+          ar: "الصافات",
+          en: "As-Saffat",
+          juz: 23,
+          ayat: 182,
+          type: "Makkiyah",
+        },
+        { n: 38, ar: "ص", en: "Sad", juz: 23, ayat: 88, type: "Makkiyah" },
+        {
+          n: 39,
+          ar: "الزمر",
+          en: "Az-Zumar",
+          juz: 23,
+          ayat: 75,
+          type: "Makkiyah",
+        },
+        {
+          n: 40,
+          ar: "غافر",
+          en: "Ghafir",
+          juz: 24,
+          ayat: 85,
+          type: "Makkiyah",
+        },
+        {
+          n: 41,
+          ar: "فصلت",
+          en: "Fussilat",
+          juz: 24,
+          ayat: 54,
+          type: "Makkiyah",
+        },
+        {
+          n: 42,
+          ar: "الشورى",
+          en: "Ash-Shura",
+          juz: 25,
+          ayat: 53,
+          type: "Makkiyah",
+        },
+        {
+          n: 43,
+          ar: "الزخرف",
+          en: "Az-Zukhruf",
+          juz: 25,
+          ayat: 89,
+          type: "Makkiyah",
+        },
+        {
+          n: 44,
+          ar: "الدخان",
+          en: "Ad-Dukhan",
+          juz: 25,
+          ayat: 59,
+          type: "Makkiyah",
+        },
+        {
+          n: 45,
+          ar: "الجاثية",
+          en: "Al-Jathiyah",
+          juz: 25,
+          ayat: 37,
+          type: "Makkiyah",
+        },
+        {
+          n: 46,
+          ar: "الأحقاف",
+          en: "Al-Ahqaf",
+          juz: 26,
+          ayat: 35,
+          type: "Makkiyah",
+        },
+        {
+          n: 47,
+          ar: "محمد",
+          en: "Muhammad",
+          juz: 26,
+          ayat: 38,
+          type: "Madaniyah",
+        },
+        {
+          n: 48,
+          ar: "الفتح",
+          en: "Al-Fath",
+          juz: 26,
+          ayat: 29,
+          type: "Madaniyah",
+        },
+        {
+          n: 49,
+          ar: "الحجرات",
+          en: "Al-Hujurat",
+          juz: 26,
+          ayat: 18,
+          type: "Madaniyah",
+        },
+        { n: 50, ar: "ق", en: "Qaf", juz: 26, ayat: 45, type: "Makkiyah" },
+        {
+          n: 51,
+          ar: "الذاريات",
+          en: "Adh-Dhariyat",
+          juz: 26,
+          ayat: 60,
+          type: "Makkiyah",
+        },
+        {
+          n: 52,
+          ar: "الطور",
+          en: "At-Tur",
+          juz: 27,
+          ayat: 49,
+          type: "Makkiyah",
+        },
+        {
+          n: 53,
+          ar: "النجم",
+          en: "An-Najm",
+          juz: 27,
+          ayat: 62,
+          type: "Makkiyah",
+        },
+        {
+          n: 54,
+          ar: "القمر",
+          en: "Al-Qamar",
+          juz: 27,
+          ayat: 55,
+          type: "Makkiyah",
+        },
+        {
+          n: 55,
+          ar: "الرحمن",
+          en: "Ar-Rahman",
+          juz: 27,
+          ayat: 78,
+          type: "Madaniyah",
+        },
+        {
+          n: 56,
+          ar: "الواقعة",
+          en: "Al-Waqiah",
+          juz: 27,
+          ayat: 96,
+          type: "Makkiyah",
+        },
+        {
+          n: 57,
+          ar: "الحديد",
+          en: "Al-Hadid",
+          juz: 27,
+          ayat: 29,
+          type: "Madaniyah",
+        },
+        {
+          n: 58,
+          ar: "المجادلة",
+          en: "Al-Mujadila",
+          juz: 28,
+          ayat: 22,
+          type: "Madaniyah",
+        },
+        {
+          n: 59,
+          ar: "الحشر",
+          en: "Al-Hashr",
+          juz: 28,
+          ayat: 24,
+          type: "Madaniyah",
+        },
+        {
+          n: 60,
+          ar: "الممتحنة",
+          en: "Al-Mumtahanah",
+          juz: 28,
+          ayat: 13,
+          type: "Madaniyah",
+        },
+        {
+          n: 61,
+          ar: "الصف",
+          en: "As-Saf",
+          juz: 28,
+          ayat: 14,
+          type: "Madaniyah",
+        },
+        {
+          n: 62,
+          ar: "الجمعة",
+          en: "Al-Jumuah",
+          juz: 28,
+          ayat: 11,
+          type: "Madaniyah",
+        },
+        {
+          n: 63,
+          ar: "المنافقون",
+          en: "Al-Munafiqun",
+          juz: 28,
+          ayat: 11,
+          type: "Madaniyah",
+        },
+        {
+          n: 64,
+          ar: "التغابن",
+          en: "At-Taghabun",
+          juz: 28,
+          ayat: 18,
+          type: "Madaniyah",
+        },
+        {
+          n: 65,
+          ar: "الطلاق",
+          en: "At-Talaq",
+          juz: 28,
+          ayat: 12,
+          type: "Madaniyah",
+        },
+        {
+          n: 66,
+          ar: "التحريم",
+          en: "At-Tahrim",
+          juz: 28,
+          ayat: 12,
+          type: "Madaniyah",
+        },
+        {
+          n: 67,
+          ar: "الملك",
+          en: "Al-Mulk",
+          juz: 29,
+          ayat: 30,
+          type: "Makkiyah",
+        },
+        {
+          n: 68,
+          ar: "القلم",
+          en: "Al-Qalam",
+          juz: 29,
+          ayat: 52,
+          type: "Makkiyah",
+        },
+        {
+          n: 69,
+          ar: "الحاقة",
+          en: "Al-Haqqah",
+          juz: 29,
+          ayat: 52,
+          type: "Makkiyah",
+        },
+        {
+          n: 70,
+          ar: "المعارج",
+          en: "Al-Maarij",
+          juz: 29,
+          ayat: 44,
+          type: "Makkiyah",
+        },
+        { n: 71, ar: "نوح", en: "Nuh", juz: 29, ayat: 28, type: "Makkiyah" },
+        {
+          n: 72,
+          ar: "الجن",
+          en: "Al-Jinn",
+          juz: 29,
+          ayat: 28,
+          type: "Makkiyah",
+        },
+        {
+          n: 73,
+          ar: "المزمل",
+          en: "Al-Muzzammil",
+          juz: 29,
+          ayat: 20,
+          type: "Makkiyah",
+        },
+        {
+          n: 74,
+          ar: "المدثر",
+          en: "Al-Muddaththir",
+          juz: 29,
+          ayat: 56,
+          type: "Makkiyah",
+        },
+        {
+          n: 75,
+          ar: "القيامة",
+          en: "Al-Qiyamah",
+          juz: 29,
+          ayat: 40,
+          type: "Makkiyah",
+        },
+        {
+          n: 76,
+          ar: "الإنسان",
+          en: "Al-Insan",
+          juz: 29,
+          ayat: 31,
+          type: "Madaniyah",
+        },
+        {
+          n: 77,
+          ar: "المرسلات",
+          en: "Al-Mursalat",
+          juz: 29,
+          ayat: 50,
+          type: "Makkiyah",
+        },
+        {
+          n: 78,
+          ar: "النبأ",
+          en: "An-Naba",
+          juz: 30,
+          ayat: 40,
+          type: "Makkiyah",
+        },
+        {
+          n: 79,
+          ar: "النازعات",
+          en: "An-Naziat",
+          juz: 30,
+          ayat: 46,
+          type: "Makkiyah",
+        },
+        { n: 80, ar: "عبس", en: "Abasa", juz: 30, ayat: 42, type: "Makkiyah" },
+        {
+          n: 81,
+          ar: "التكوير",
+          en: "At-Takwir",
+          juz: 30,
+          ayat: 29,
+          type: "Makkiyah",
+        },
+        {
+          n: 82,
+          ar: "الانفطار",
+          en: "Al-Infitar",
+          juz: 30,
+          ayat: 19,
+          type: "Makkiyah",
+        },
+        {
+          n: 83,
+          ar: "المطففين",
+          en: "Al-Mutaffifin",
+          juz: 30,
+          ayat: 36,
+          type: "Makkiyah",
+        },
+        {
+          n: 84,
+          ar: "الانشقاق",
+          en: "Al-Inshiqaq",
+          juz: 30,
+          ayat: 25,
+          type: "Makkiyah",
+        },
+        {
+          n: 85,
+          ar: "البروج",
+          en: "Al-Buruj",
+          juz: 30,
+          ayat: 22,
+          type: "Makkiyah",
+        },
+        {
+          n: 86,
+          ar: "الطارق",
+          en: "At-Tariq",
+          juz: 30,
+          ayat: 17,
+          type: "Makkiyah",
+        },
+        {
+          n: 87,
+          ar: "الأعلى",
+          en: "Al-Ala",
+          juz: 30,
+          ayat: 19,
+          type: "Makkiyah",
+        },
+        {
+          n: 88,
+          ar: "الغاشية",
+          en: "Al-Ghashiyah",
+          juz: 30,
+          ayat: 26,
+          type: "Makkiyah",
+        },
+        {
+          n: 89,
+          ar: "الفجر",
+          en: "Al-Fajr",
+          juz: 30,
+          ayat: 30,
+          type: "Makkiyah",
+        },
+        {
+          n: 90,
+          ar: "البلد",
+          en: "Al-Balad",
+          juz: 30,
+          ayat: 20,
+          type: "Makkiyah",
+        },
+        {
+          n: 91,
+          ar: "الشمس",
+          en: "Ash-Shams",
+          juz: 30,
+          ayat: 15,
+          type: "Makkiyah",
+        },
+        {
+          n: 92,
+          ar: "الليل",
+          en: "Al-Layl",
+          juz: 30,
+          ayat: 21,
+          type: "Makkiyah",
+        },
+        {
+          n: 93,
+          ar: "الضحى",
+          en: "Ad-Duha",
+          juz: 30,
+          ayat: 11,
+          type: "Makkiyah",
+        },
+        {
+          n: 94,
+          ar: "الشرح",
+          en: "Ash-Sharh",
+          juz: 30,
+          ayat: 8,
+          type: "Makkiyah",
+        },
+        {
+          n: 95,
+          ar: "التين",
+          en: "At-Tin",
+          juz: 30,
+          ayat: 8,
+          type: "Makkiyah",
+        },
+        {
+          n: 96,
+          ar: "العلق",
+          en: "Al-Alaq",
+          juz: 30,
+          ayat: 19,
+          type: "Makkiyah",
+        },
+        {
+          n: 97,
+          ar: "القدر",
+          en: "Al-Qadr",
+          juz: 30,
+          ayat: 5,
+          type: "Makkiyah",
+        },
+        {
+          n: 98,
+          ar: "البينة",
+          en: "Al-Bayyinah",
+          juz: 30,
+          ayat: 8,
+          type: "Madaniyah",
+        },
+        {
+          n: 99,
+          ar: "الزلزلة",
+          en: "Az-Zalzalah",
+          juz: 30,
+          ayat: 8,
+          type: "Madaniyah",
+        },
+        {
+          n: 100,
+          ar: "العاديات",
+          en: "Al-Adiyat",
+          juz: 30,
+          ayat: 11,
+          type: "Makkiyah",
+        },
+        {
+          n: 101,
+          ar: "القارعة",
+          en: "Al-Qariah",
+          juz: 30,
+          ayat: 11,
+          type: "Makkiyah",
+        },
+        {
+          n: 102,
+          ar: "التكاثر",
+          en: "At-Takathur",
+          juz: 30,
+          ayat: 8,
+          type: "Makkiyah",
+        },
+        {
+          n: 103,
+          ar: "العصر",
+          en: "Al-Asr",
+          juz: 30,
+          ayat: 3,
+          type: "Makkiyah",
+        },
+        {
+          n: 104,
+          ar: "الهمزة",
+          en: "Al-Humazah",
+          juz: 30,
+          ayat: 9,
+          type: "Makkiyah",
+        },
+        {
+          n: 105,
+          ar: "الفيل",
+          en: "Al-Fil",
+          juz: 30,
+          ayat: 5,
+          type: "Makkiyah",
+        },
+        {
+          n: 106,
+          ar: "قريش",
+          en: "Quraysh",
+          juz: 30,
+          ayat: 4,
+          type: "Makkiyah",
+        },
+        {
+          n: 107,
+          ar: "الماعون",
+          en: "Al-Maun",
+          juz: 30,
+          ayat: 7,
+          type: "Makkiyah",
+        },
+        {
+          n: 108,
+          ar: "الكوثر",
+          en: "Al-Kawthar",
+          juz: 30,
+          ayat: 3,
+          type: "Makkiyah",
+        },
+        {
+          n: 109,
+          ar: "الكافرون",
+          en: "Al-Kafirun",
+          juz: 30,
+          ayat: 6,
+          type: "Makkiyah",
+        },
+        {
+          n: 110,
+          ar: "النصر",
+          en: "An-Nasr",
+          juz: 30,
+          ayat: 3,
+          type: "Madaniyah",
+        },
+        {
+          n: 111,
+          ar: "المسد",
+          en: "Al-Masad",
+          juz: 30,
+          ayat: 5,
+          type: "Makkiyah",
+        },
+        {
+          n: 112,
+          ar: "الإخلاص",
+          en: "Al-Ikhlas",
+          juz: 30,
+          ayat: 4,
+          type: "Makkiyah",
+        },
+        {
+          n: 113,
+          ar: "الفلق",
+          en: "Al-Falaq",
+          juz: 30,
+          ayat: 5,
+          type: "Makkiyah",
+        },
+        {
+          n: 114,
+          ar: "الناس",
+          en: "An-Nas",
+          juz: 30,
+          ayat: 6,
+          type: "Makkiyah",
+        },
+      ];
+
+      // ── STATE ──
+      let tasbihCount = 0,
+        tasbihTarget = 33,
+        tasbihLabelText = "SubhanAllah",
+        currentMood = "";
+      let currentQariIdx = 0;
+      let currentSurahN = null,
+        playMode = "once",
+        audioSpeed = 1;
+      let filteredSurahs = [...SURAHS],
+        surahJuzFilter = 0,
+        isPlaying = false;
+      const audio = document.getElementById("quranAudio");
+
+      let currentAyah = 1;
+      let totalAyah = 0;
+
+      audio.onended = () => {
+        playNextAyah();
+      };
+
+      // ── INIT ──
+      document.addEventListener("DOMContentLoaded", () => {
+        initNav();
+        initSidebar();
+        updateNavbarDate();
+        initHariRamadhan();
+        initSholatStrip();
+        randomQuote();
+        setTip();
+        updateHomeProgress();
+        initJuzGrid();
+        initTargetList();
+        initDoaList();
+        initCalendar();
+        initHariSelect();
+        updateJadwalHari();
+        renderMenuGrid("all");
+        renderArtikel("all");
+        loadCatatan();
+        initStatistik();
+        initEditorDate();
+        hitungFitrah();
+        renderQariList();
+        renderSurahList(SURAHS);
+        initAudioEvents();
+        setInterval(tick, 1000);
+        setInterval(updateNavbarDate, 30000);
+      });
+
+      // ── NAVIGATION ──
+      function initNav() {
+        document.querySelectorAll("[data-section]").forEach((el) => {
+          el.addEventListener("click", (e) => {
+            e.preventDefault();
+            navigateTo(el.dataset.section);
+            closeSidebar();
+          });
+        });
+      }
+      function navigateTo(sec) {
+        document
+          .querySelectorAll(".section")
+          .forEach((s) => s.classList.remove("active"));
+        document
+          .querySelectorAll("[data-section]")
+          .forEach((n) => n.classList.remove("active"));
+        const el = document.getElementById("section-" + sec);
+        if (el) el.classList.add("active");
+        document
+          .querySelectorAll(`[data-section="${sec}"]`)
+          .forEach((n) => n.classList.add("active"));
+        if (sec === "statistik") initStatistik();
+        if (sec === "home") updateHomeProgress();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      // ── SIDEBAR ──
+      function initSidebar() {
+        document
+          .getElementById("hamburgerBtn")
+          .addEventListener("click", openSidebar);
+        document
+          .getElementById("sidebarClose")
+          .addEventListener("click", closeSidebar);
+        document
+          .getElementById("sidebarOverlay")
+          .addEventListener("click", closeSidebar);
+      }
+      function openSidebar() {
+        document.getElementById("sidebar").classList.add("open");
+        document.getElementById("sidebarOverlay").classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
+      function closeSidebar() {
+        document.getElementById("sidebar").classList.remove("open");
+        document.getElementById("sidebarOverlay").classList.remove("active");
+        document.body.style.overflow = "";
+      }
+
+      function updateNavbarDate() {
+        const d = new Date();
+        document.getElementById("navbarDate").textContent = `${
+          HARI_NAMA[d.getDay()]
+        }, ${d.getDate()} ${BULAN_NAMA[d.getMonth()]} ${d.getFullYear()}`;
+      }
+
+      function getRamadhanIdx() {
+        const now = new Date();
+        const today = new Date(
+          now.getFullYear(),
+          now.getMonth(),
+          now.getDate()
+        );
+        const diff = Math.floor((today - RAMADHAN_START) / 86400000);
+        return Math.max(0, Math.min(29, diff));
+      }
+
+      function initHariRamadhan() {
+        const idx = getRamadhanIdx();
+        const hari = Math.max(1, Math.min(30, idx + 1));
+        const sisa = 30 - hari;
+        el("hariRamadhan").textContent = hari;
+        el("hariSisa").textContent =
+          sisa > 0 ? `Sisa ${sisa} hari lagi` : "Hari terakhir Ramadhan 🌙";
+        el("hariFill").style.width = (hari / 30) * 100 + "%";
+      }
+
+      function tick() {
+        updateCountdown();
+        updateNextSholat();
+      }
+
+      function updateCountdown() {
+        const idx = getRamadhanIdx();
+        const safe = Math.max(0, Math.min(29, idx));
+        const maghrib = IMSAKIYAH[safe][6]; // idx 6 = Maghrib
+        const imsak = IMSAKIYAH[safe][0];
+        const imsakTmrw = IMSAKIYAH[Math.min(29, safe + 1)][0];
+        const now = new Date();
+        const nowSec =
+          now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
+        const maghribSec = parseTimeSec(maghrib);
+        let diff = maghribSec - nowSec;
+        if (diff < 0) diff += 86400;
+        el("cd-h").textContent = String(Math.floor(diff / 3600)).padStart(
+          2,
+          "0"
+        );
+        el("cd-m").textContent = String(
+          Math.floor((diff % 3600) / 60)
+        ).padStart(2, "0");
+        el("cd-s").textContent = String(diff % 60).padStart(2, "0");
+        el("countdownBukaTime").textContent = `Maghrib: ${maghrib}`;
+        el(
+          "imsak-info"
+        ).textContent = `⏰ Imsak: ${imsak} | Imsak besok: ${imsakTmrw}`;
+      }
+
+      function updateNextSholat() {
+        const idx = getRamadhanIdx();
+        const safe = Math.max(0, Math.min(29, idx));
+        const row = IMSAKIYAH[safe];
+        const now = new Date();
+        const nowSec =
+          now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
+        let next = null;
+        for (const s of SHOLAT_DISPLAY) {
+          if (parseTimeSec(row[s.idx]) > nowSec) {
+            next = s;
+            break;
+          }
+        }
+        if (!next) next = SHOLAT_DISPLAY[0];
+        const nextRow =
+          next === SHOLAT_DISPLAY[0] ? IMSAKIYAH[Math.min(29, safe + 1)] : row;
+        const nextTime = nextRow[next.idx];
+        let diff = parseTimeSec(nextTime) - nowSec;
+        if (diff < 0) diff += 86400;
+        setText("nextSholatName", next.name);
+        setText("ns-h", String(Math.floor(diff / 3600)).padStart(2, "0"));
+        setText(
+          "ns-m",
+          String(Math.floor((diff % 3600) / 60)).padStart(2, "0")
+        );
+        setText("ns-s", String(diff % 60).padStart(2, "0"));
+        setText("ns-waktu", row[next.idx]);
+        document
+          .querySelectorAll(".sc-sholat")
+          .forEach((c) => c.classList.remove("next-s"));
+        document
+          .querySelectorAll(".ss-item")
+          .forEach((c) => c.classList.remove("next"));
+        document
+          .querySelectorAll(`[data-sholat="${next.name}"]`)
+          .forEach((c) => {
+            c.classList.add("next-s");
+            c.classList.add("next");
+          });
+      }
+
+      function initSholatStrip() {
+        const idx = getRamadhanIdx();
+        const safe = Math.max(0, Math.min(29, idx));
+        const row = IMSAKIYAH[safe];
+        const strip = el("sholatStrip");
+        if (!strip) return;
+        strip.innerHTML = SHOLAT_DISPLAY.map(
+          (s) => `
+    <div class="ss-item" data-sholat="${s.name}">
+      <div class="ss-name">${s.icon} ${s.name}</div>
+      <div class="ss-time">${row[s.idx]}</div>
+    </div>`
+        ).join("");
+      }
+
+      function initHariSelect() {
+        const sel = el("hariSelect");
+        if (!sel) return;
+        sel.innerHTML = "";
+        for (let i = 0; i < 30; i++) {
+          const d = new Date(2026, 1, 19 + i);
+          sel.innerHTML += `<option value="${i}">Hari ke-${
+            i + 1
+          } (${d.getDate()} ${BULAN_NAMA[d.getMonth()]})</option>`;
+        }
+        sel.value = Math.max(0, Math.min(29, getRamadhanIdx()));
+      }
+
+      function updateJadwalHari() {
+        const sel = el("hariSelect");
+        if (!sel) return;
+        const idx = parseInt(sel.value);
+        renderSholatCards(idx);
+        renderImsakiyahTable();
+      }
+
+      function renderSholatCards(idx) {
+        const safe = Math.max(0, Math.min(29, idx));
+        const row = IMSAKIYAH[safe];
+        const c = el("sholatCards");
+        if (!c) return;
+        c.innerHTML = SHOLAT_DISPLAY.map(
+          (s) => `
+    <div class="sc-sholat" data-sholat="${s.name}">
+      <div class="sc-sholat-icon">${s.icon}</div>
+      <div class="sc-sholat-name">${s.name}</div>
+      <div class="sc-sholat-time">${row[s.idx]}</div>
+    </div>`
+        ).join("");
+      }
+
+      function renderImsakiyahTable() {
+        const tbody = el("imsakiyahBody");
+        if (!tbody) return;
+        const todayIdx = getRamadhanIdx();
+        tbody.innerHTML = IMSAKIYAH.map((row, i) => {
+          const d = new Date(2026, 1, 19 + i);
+          const isToday = i === todayIdx,
+            isJumat = d.getDay() === 5;
+          return `<tr class="${isToday ? "today-row" : ""} ${
+            isJumat ? "jumat-row" : ""
+          }">
+      <td>${HARI_NAMA[d.getDay()].slice(0, 3)}</td>
+      <td>${d.getDate()} ${BULAN_NAMA[d.getMonth()].slice(0, 3)}</td>
+      <td>${row[0]}</td>
+      <td>${row[1]}</td>
+      <td>${row[4]}</td>
+      <td>${row[5]}</td>
+      <td class="maghrib-col">${row[6]}</td>
+      <td>${row[7]}</td>
+    </tr>`;
+        }).join("");
+      }
+
+      // ── TILAWAH / JUZ ──
+      function initJuzGrid() {
+        const done = lsGet("tilawah", []);
+        const grid = el("juzGrid");
+        if (!grid) return;
+        grid.innerHTML = "";
+        for (let i = 1; i <= 30; i++) {
+          const isDone = done.includes(i);
+          const d = document.createElement("div");
+          d.className = "juz-box" + (isDone ? " done" : "");
+          d.innerHTML = `<span class="juz-num">${i}</span>${
+            isDone ? '<span class="juz-check">✓</span>' : ""
+          }`;
+          d.onclick = () => toggleJuz(i);
+          grid.appendChild(d);
+        }
+        updateTilawahUI(done.length);
+      }
+      function toggleJuz(n) {
+        let done = lsGet("tilawah", []);
+        done = done.includes(n) ? done.filter((x) => x !== n) : [...done, n];
+        lsSet("tilawah", done);
+        initJuzGrid();
+        updateHomeProgress();
+        showToast(
+          done.includes(n) ? `Juz ${n} selesai ✓` : `Juz ${n} dibatalkan`
+        );
+      }
+      function updateTilawahUI(count) {
+        const pct = Math.round((count / 30) * 100);
+        setText("tilawahPct", pct + "%");
+        setText("tilawahDone", count + " juz");
+        setText(
+          "tilawahNote",
+          count === 30
+            ? "🎉 Alhamdulillah, khatam!"
+            : "Ketuk juz untuk menandai selesai"
+        );
+        setWidth("tilawahBar", pct);
+        const idx = getRamadhanIdx();
+        if (count > 0 && idx > 0) {
+          const daily = count / (idx + 1);
+          const remaining = 30 - count;
+          const daysNeeded = Math.ceil(remaining / daily);
+          setText(
+            "tilawahEst",
+            count < 30
+              ? `📅 Estimasi khatam: ${daysNeeded} hari lagi (${daily.toFixed(
+                  1
+                )} juz/hari)`
+              : ""
+          );
+        }
+      }
+      function resetTilawah() {
+        if (!confirm("Reset semua progress tilawah?")) return;
+        lsSet("tilawah", []);
+        initJuzGrid();
+        updateHomeProgress();
+        showToast("Tilawah direset 🔄");
+      }
+      function markAllJuz() {
+        lsSet(
+          "tilawah",
+          Array.from({ length: 30 }, (_, i) => i + 1)
+        );
+        initJuzGrid();
+        updateHomeProgress();
+        showToast("Alhamdulillah, semua juz ditandai! 🎉");
+      }
+
+      // ── TARGET ──
+      function initTargetList() {
+        const done = lsGet("targets_" + todayKey(), []);
+        const list = el("targetList");
+        if (!list) return;
+        list.innerHTML = TARGETS_DATA.map((t) => {
+          const isDone = done.includes(t.id);
+          return `<div class="target-item${
+            isDone ? " done" : ""
+          }" onclick="toggleTarget('${t.id}')">
+      <div class="t-check">${isDone ? "✓" : ""}</div>
+      <div class="t-icon">${t.icon}</div>
+      <div class="t-name">${t.name}</div>
+    </div>`;
+        }).join("");
+        const pct = Math.round((done.length / TARGETS_DATA.length) * 100);
+        setText("donutLabel", pct + "%");
+        setText("targetDone", done.length);
+        setText("targetTotal", TARGETS_DATA.length);
+        setWidth("targetBar", pct);
+        const circumference = 251.2;
+        const fill = (pct / 100) * circumference;
+        const df = el("donutFill");
+        if (df)
+          df.setAttribute(
+            "stroke-dasharray",
+            `${fill} ${circumference - fill}`
+          );
+        const now = new Date();
+        setText(
+          "targetDateHero",
+          formatTanggal(now) + ` • Ramadhan Hari ke-${getRamadhanIdx() + 1}`
+        );
+      }
+      function toggleTarget(id) {
+        let done = lsGet("targets_" + todayKey(), []);
+        done = done.includes(id) ? done.filter((x) => x !== id) : [...done, id];
+        lsSet("targets_" + todayKey(), done);
+        initTargetList();
+        updateHomeProgress();
+      }
+      function resetTarget() {
+        if (!confirm("Reset target hari ini?")) return;
+        lsSet("targets_" + todayKey(), []);
+        initTargetList();
+        updateHomeProgress();
+        showToast("Target harian direset 🔄");
+      }
+
+      // ── DOA ──
+      function initDoaList() {
+        const dl = el("doaList");
+        if (dl) dl.innerHTML = DUAS.map(renderDoa).join("");
+        const dzl = el("dzikirList");
+        if (dzl) dzl.innerHTML = DZIKIR_LIST.map(renderDoa).join("");
+      }
+      function renderDoa(d) {
+        return `<div class="doa-card">
+    <div class="doa-tag">${d.tag}</div>
+    <div class="doa-title">${d.title}</div>
+    <div class="doa-arabic">${d.arabic}</div>
+    <div class="doa-latin">${d.latin}</div>
+    <div class="doa-arti">${d.arti}</div>
+  </div>`;
+      }
+      function showDoaTab(tab, btn) {
+        document
+          .querySelectorAll("#section-doa .tab-btn")
+          .forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        document
+          .querySelectorAll("#section-doa .tab-content")
+          .forEach((t) => t.classList.remove("active"));
+        el("tab-" + tab).classList.add("active");
+      }
+
+      // ── TASBIH ──
+      function incrementTasbih() {
+        tasbihCount++;
+        el("tasbihCount").textContent = tasbihCount;
+        const pct = Math.min(100, (tasbihCount / tasbihTarget) * 100);
+        setWidth("tasbihFill", pct);
+        if (tasbihCount === tasbihTarget) {
+          showToast(`Alhamdulillah! ${tasbihTarget}× ${tasbihLabelText} 🎉`);
+          el("tasbihCount").style.color = "var(--gold)";
+          setTimeout(() => {
+            el("tasbihCount").style.color = "";
+          }, 800);
+        }
+        const btn = el("tasbihBtn");
+        btn.style.transform = "scale(.93)";
+        setTimeout(() => {
+          btn.style.transform = "";
+        }, 120);
+      }
+      function resetTasbih() {
+        tasbihCount = 0;
+        el("tasbihCount").textContent = 0;
+        setWidth("tasbihFill", 0);
+      }
+      function setTasbihLabel(label, btn) {
+        tasbihLabelText = label;
+        el("tasbihLabel").textContent = label;
+        document
+          .querySelectorAll(".preset-btn")
+          .forEach((b) => b.classList.remove("active"));
+        if (btn) btn.classList.add("active");
+        resetTasbih();
+      }
+      function setTarget(n, btn) {
+        tasbihTarget = n;
+        document
+          .querySelectorAll(".t-target")
+          .forEach((b) => b.classList.remove("active"));
+        if (btn) btn.classList.add("active");
+        const pct = Math.min(100, (tasbihCount / n) * 100);
+        setWidth("tasbihFill", pct);
+      }
+
+      // ── KALENDER ──
+      function initCalendar() {
+        const grid = el("calGrid");
+        if (!grid) return;
+        const firstDay = 4;
+        grid.innerHTML = "";
+        const marked = lsGet("cal_marked", []);
+        const todayIdx = getRamadhanIdx();
+        for (let i = 0; i < firstDay; i++) {
+          const e = document.createElement("div");
+          e.className = "cal-cell empty";
+          grid.appendChild(e);
+        }
+        for (let d = 1; d <= 30; d++) {
+          const dateObj = new Date(2026, 1, 19 + d - 1);
+          const isToday = d - 1 === todayIdx,
+            isJumat = dateObj.getDay() === 5,
+            isMarked = marked.includes(d);
+          const div = document.createElement("div");
+          div.className = `cal-cell${isToday ? " today" : ""}${
+            isJumat ? " jumat" : ""
+          }${isMarked ? " marked" : ""}`;
+          div.innerHTML = `${d}<br><span class="cal-hari">${dateObj.getDate()}/${
+            dateObj.getMonth() + 1
+          }</span>`;
+          div.onclick = () => calClick(d, div);
+          grid.appendChild(div);
+        }
+      }
+      function calClick(d, div) {
+        let marked = lsGet("cal_marked", []);
+        const has = marked.includes(d);
+        marked = has ? marked.filter((x) => x !== d) : [...marked, d];
+        lsSet("cal_marked", marked);
+        div.classList.toggle("marked", !has);
+        const dateObj = new Date(2026, 1, 19 + d - 1);
+        const imsakRow = IMSAKIYAH[d - 1];
+        const detail = el("calDetail");
+        detail.style.display = "block";
+        el("calDetailHead").textContent = `📅 Ramadhan Hari ke-${d} — ${
+          HARI_NAMA[dateObj.getDay()]
+        }, ${dateObj.getDate()} ${BULAN_NAMA[dateObj.getMonth()]} 2026`;
+        el("calDetailBody").innerHTML = `Status: ${
+          !has
+            ? "✅ Ditandai sebagai hari ibadah aktif"
+            : "⬜ Tandai dibatalkan"
+        }`;
+        el(
+          "calDetailJadwal"
+        ).innerHTML = `<strong>Jadwal Sholat:</strong><br>🌅 Subuh ${imsakRow[1]} | ☀️ Dzuhur ${imsakRow[4]} | 🌤 Ashar ${imsakRow[5]} | 🌇 Maghrib ${imsakRow[6]} | 🌙 Isya ${imsakRow[7]}<br>⏰ Imsak: ${imsakRow[0]}`;
+      }
+
+      // ── ZAKAT ──
+      function hitungZakat() {
+        const harta = parseFloat(el("hartaInput").value) || 0;
+        const emas = parseFloat(el("emasInput").value) || 1600000;
+        const nisab = 85 * emas;
+        const res = el("zakatResult");
+        res.style.display = "block";
+        setText("nisabVal", "Rp " + fmt(nisab));
+        setText("hartaVal", "Rp " + fmt(harta));
+        if (harta >= nisab) {
+          setText("zakatStatus", "✅ Wajib Zakat");
+          setText("zakatAmount", "Rp " + fmt(harta * 0.025));
+        } else {
+          setText("zakatStatus", "❌ Belum mencapai nisab");
+          setText("zakatAmount", "Rp 0");
+        }
+      }
+      function hitungFitrah() {
+        const jiwa = parseInt(el("jiwaInput")?.value) || 4;
+        const beras = parseFloat(el("berasInput")?.value) || 16000;
+        setText("fitrahBeras", jiwa * 2.5 + " kg");
+        setText("fitrahAmount", "Rp " + fmt(jiwa * 2.5 * beras));
+      }
+      function hitungProfesi() {
+        const gaji = parseFloat(el("gajiInput")?.value) || 0;
+        const peng = parseFloat(el("pengeluaranInput")?.value) || 0;
+        const bersih = Math.max(0, gaji - peng);
+        const nisab = 520 * 16000;
+        const res = el("profesiResult");
+        res.style.display = "block";
+        setText("bersihVal", "Rp " + fmt(bersih));
+        setText("nisabProfesi", "Rp " + fmt(nisab));
+        if (bersih >= nisab) {
+          setText("profesiStatus", "✅ Wajib Zakat Profesi");
+          setText("profesiAmount", "Rp " + fmt(bersih * 0.025));
+        } else {
+          setText("profesiStatus", "❌ Belum mencapai nisab");
+          setText("profesiAmount", "Rp 0");
+        }
+      }
+      function showTab(prefix, name, btn) {
+        document
+          .querySelectorAll(`#section-zakat .tab-btn`)
+          .forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        document
+          .querySelectorAll(`[id^="${prefix}-"]`)
+          .forEach((t) => t.classList.remove("active"));
+        el(`${prefix}-${name}`).classList.add("active");
+        if (name === "fitrah") hitungFitrah();
+      }
+
+      // ── MENU ──
+      function renderMenuGrid(filter) {
+        const grid = el("menuGrid");
+        if (!grid) return;
+        const items =
+          filter === "all"
+            ? MENUS_DATA
+            : MENUS_DATA.filter((m) => m.cat === filter || m.type === filter);
+        if (!items.length) {
+          grid.innerHTML =
+            '<div class="empty-state"><span class="empty-icon">🍽</span>Tidak ada menu.</div>';
+          return;
+        }
+        grid.innerHTML = items
+          .map(
+            (m) => `
+    <div class="menu-card">
+      <div class="menu-img menu-img-${m.cat}">${m.emoji}</div>
+      <div class="menu-body">
+        <div class="menu-tag">${
+          m.type === "sahur" ? "🌙 Sahur" : "🌅 Buka"
+        }</div>
+        <div class="menu-name">${m.name}</div>
+        <div class="menu-desc">${m.desc}</div>
+        <div class="menu-calori">🔥 ${m.kal}</div>
+      </div>
+    </div>`
+          )
+          .join("");
+      }
+      function filterMenu(f, btn) {
+        document
+          .querySelectorAll("#section-menu .filter-btn")
+          .forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderMenuGrid(f);
+      }
+
+      // ── ARTIKEL ──
+      function renderArtikel(filter) {
+        const list = el("artikelList");
+        if (!list) return;
+        const items =
+          filter === "all"
+            ? ARTIKELS_DATA
+            : ARTIKELS_DATA.filter((a) => a.cat === filter);
+        list.innerHTML = items
+          .map(
+            (a) => `
+    <div class="artikel-card">
+      <div class="artikel-emoji">${a.emoji}</div>
+      <div>
+        <div class="artikel-tag">${a.tag}</div>
+        <div class="artikel-title">${a.title}</div>
+        <div class="artikel-snippet">${a.snippet}</div>
+        <div class="artikel-meta">⏱ ${a.menit}</div>
+      </div>
+    </div>`
+          )
+          .join("");
+      }
+      function filterArtikel(f, btn) {
+        document
+          .querySelectorAll("#section-kajian .filter-btn")
+          .forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderArtikel(f);
+      }
+
+      // ── CATATAN ──
+      function initEditorDate() {
+        const now = new Date();
+        setText(
+          "editorDate",
+          `✍️ ${HARI_NAMA[now.getDay()]}, ${now.getDate()} ${
+            BULAN_NAMA[now.getMonth()]
+          } ${now.getFullYear()} — Ramadhan Hari ke-${getRamadhanIdx() + 1}`
+        );
+        const ta = el("catatanInput");
+        if (ta)
+          ta.addEventListener("input", () => {
+            setText("charCount", ta.value.length + " karakter");
+          });
+      }
+      function setMood(mood, btn) {
+        currentMood = mood;
+        document
+          .querySelectorAll(".mood-btn")
+          .forEach((b) => b.classList.remove("active"));
+        if (btn) btn.classList.add("active");
+      }
+      function saveCatatan() {
+        const ta = el("catatanInput");
+        const text = ta.value.trim();
+        if (!text) {
+          showToast("Tuliskan catatan terlebih dahulu");
+          return;
+        }
+        let catatans = lsGet("catatans", []);
+        catatans.unshift({
+          id: Date.now(),
+          date: new Date().toLocaleDateString("id-ID", {
+            weekday: "long",
+            year: "numeric",
+            month: "long",
+            day: "numeric",
+          }),
+          hari: getRamadhanIdx() + 1,
+          mood: currentMood,
+          text,
+        });
+        lsSet("catatans", catatans);
+        ta.value = "";
+        setText("charCount", "0 karakter");
+        currentMood = "";
+        document
+          .querySelectorAll(".mood-btn")
+          .forEach((b) => b.classList.remove("active"));
+        loadCatatan();
+        updateHomeProgress();
+        showToast("Catatan tersimpan 💾");
+      }
+      function loadCatatan() {
+        const all = lsGet("catatans", []);
+        const list = el("catatanList");
+        if (!list) return;
+        if (!all.length) {
+          list.innerHTML = `<div class="empty-state"><span class="empty-icon">📝</span>Belum ada catatan. Mulai tulis refleksi harianmu!</div>`;
+        } else {
+          list.innerHTML = all
+            .map(
+              (c) =>
+                `<div class="catatan-card"><button class="catatan-del" onclick="deleteCatatan(${
+                  c.id
+                })">🗑</button><div class="catatan-top"><div class="catatan-date">${
+                  c.date
+                } • Hari ke-${c.hari || "?"}</div><div class="catatan-mood">${
+                  c.mood || ""
+                }</div></div><div class="catatan-text">${escHtml(
+                  c.text
+                )}</div></div>`
+            )
+            .join("");
+        }
+        const now = new Date();
+        const weekAgo = now.getTime() - 7 * 86400000;
+        const weekCount = all.filter((c) => c.id > weekAgo).length;
+        setText("cst-total", all.length);
+        setText("cst-week", weekCount);
+        const days = new Set(all.map((c) => new Date(c.id).toDateString()));
+        let streak = 0;
+        const d = new Date();
+        while (days.has(d.toDateString())) {
+          streak++;
+          d.setDate(d.getDate() - 1);
+        }
+        setText("cst-streak", streak);
+        updateCatStatHome(all.length);
+      }
+      function updateCatStatHome(count) {
+        setText("hp-catatan", count);
+        setWidth("hf-catatan", Math.min(100, (count / 30) * 100));
+      }
+      function deleteCatatan(id) {
+        let all = lsGet("catatans", []);
+        all = all.filter((c) => c.id !== id);
+        lsSet("catatans", all);
+        loadCatatan();
+      }
+      function searchCatatan() {
+        const q = el("catatanSearch").value.toLowerCase();
+        const all = lsGet("catatans", []);
+        const list = el("catatanList");
+        if (!list) return;
+        const filtered = all.filter(
+          (c) =>
+            c.text.toLowerCase().includes(q) || c.date.toLowerCase().includes(q)
+        );
+        if (!filtered.length) {
+          list.innerHTML = `<div class="empty-state"><span class="empty-icon">🔍</span>Tidak ada catatan yang cocok.</div>`;
+          return;
+        }
+        list.innerHTML = filtered
+          .map(
+            (c) =>
+              `<div class="catatan-card"><button class="catatan-del" onclick="deleteCatatan(${
+                c.id
+              })">🗑</button><div class="catatan-top"><div class="catatan-date">${
+                c.date
+              } • Hari ke-${c.hari || "?"}</div><div class="catatan-mood">${
+                c.mood || ""
+              }</div></div><div class="catatan-text">${escHtml(
+                c.text
+              )}</div></div>`
+          )
+          .join("");
+      }
+
+      // ── HOME PROGRESS ──
+      function updateHomeProgress() {
+        const juzDone = lsGet("tilawah", []).length;
+        const targetDone = lsGet("targets_" + todayKey(), []);
+        const sholatDone = TARGETS_DATA.filter(
+          (t) => t.cat === "sholat" && targetDone.includes(t.id)
+        ).length;
+        const sholatTotal = TARGETS_DATA.filter(
+          (t) => t.cat === "sholat"
+        ).length;
+        const pct = Math.round((targetDone.length / TARGETS_DATA.length) * 100);
+        const catCount = lsGet("catatans", []).length;
+        setText("hp-sholat", `${sholatDone}/${sholatTotal}`);
+        setText("hp-tilawah", `${juzDone}/30`);
+        setText("hp-target", `${pct}%`);
+        setText("hp-catatan", catCount);
+        setWidth("hf-sholat", (sholatDone / sholatTotal) * 100);
+        setWidth("hf-tilawah", (juzDone / 30) * 100);
+        setWidth("hf-target", pct);
+        setWidth("hf-catatan", Math.min(100, (catCount / 30) * 100));
+      }
+
+      // ── STATISTIK ──
+      function initStatistik() {
+        const juzDone = lsGet("tilawah", []).length;
+        const targetDone = lsGet("targets_" + todayKey(), []);
+        const catCount = lsGet("catatans", []).length;
+        const sholatDone = TARGETS_DATA.filter(
+          (t) => t.cat === "sholat" && targetDone.includes(t.id)
+        ).length;
+        const pct = Math.round((targetDone.length / TARGETS_DATA.length) * 100);
+        setText("stat-sholat", sholatDone + "/6");
+        setText("stat-juz", juzDone);
+        setText("stat-target", pct + "%");
+        setText("stat-catatan", catCount);
+        const kpct = Math.round((juzDone / 30) * 100);
+        const c2 = 345.4;
+        const kf = el("khatamFill");
+        if (kf)
+          kf.setAttribute(
+            "stroke-dasharray",
+            `${(kpct / 100) * c2} ${c2 - (kpct / 100) * c2}`
+          );
+        setText("khatamPct", kpct + "%");
+        setText("ki-done", juzDone + " / 30");
+        setText("ki-left", 30 - juzDone + " juz");
+        const hariIdx = getRamadhanIdx();
+        if (juzDone > 0 && hariIdx > 0) {
+          const rate = juzDone / (hariIdx + 1);
+          const estDays = Math.ceil((30 - juzDone) / rate);
+          setText("ki-est", estDays < 1 ? "Selesai!" : estDays + " hari lagi");
+        } else setText("ki-est", "—");
+        setText("ki-hari", hariIdx + 1);
+        const days2 = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
+        const mockSholat = [5, 4, 5, 5, 3, 5, sholatDone];
+        const mockTilawah = [2, 1, 3, 2, 1, 2, Math.min(5, juzDone)];
+        const mockTarget = [80, 60, 90, 70, 50, 85, pct];
+        const chart = el("weeklyChart");
+        if (chart) {
+          chart.innerHTML = days2
+            .map(
+              (d2, i) =>
+                `<div class="wc-col"><div class="wc-bars"><div class="wc-bar b-sholat" style="height:${
+                  (mockSholat[i] / 6) * 110
+                }px"></div><div class="wc-bar b-tilawah" style="height:${
+                  (mockTilawah[i] / 5) * 110
+                }px"></div><div class="wc-bar b-target" style="height:${
+                  (mockTarget[i] / 100) * 110
+                }px"></div></div><div class="wc-day">${d2}</div></div>`
+            )
+            .join("");
+        }
+        const sr = el("summaryTable");
+        if (sr) {
+          sr.innerHTML = [
+            ["🕌 Sholat hari ini", sholatDone + "/6 waktu"],
+            ["📖 Progress tilawah", juzDone + "/30 juz (" + kpct + "%)"],
+            [
+              "🎯 Target hari ini",
+              targetDone.length + "/" + TARGETS_DATA.length + " (" + pct + "%)",
+            ],
+            ["📝 Total catatan", catCount + " refleksi"],
+            ["📅 Hari Ramadhan", "Hari ke-" + (hariIdx + 1) + " dari 30"],
+            ["📍 Kota", "Palembang, Sumatera Selatan"],
+            ["🗓 Sumber jadwal", "Kementerian Agama RI 2026"],
+          ]
+            .map(
+              ([l, v]) =>
+                `<div class="sr-row"><span>${l}</span><strong>${v}</strong></div>`
+            )
+            .join("");
+        }
+      }
+
+      function randomQuote() {
+        const q = QUOTES[Math.floor(Math.random() * QUOTES.length)];
+        setText("quoteText", q.text);
+        setText("quoteSource", q.source);
+      }
+      function setTip() {
+        const idx = getRamadhanIdx();
+        setText("tipText", TIPS[idx % TIPS.length]);
+      }
+
+      // ── AUDIO PLAYER ──
+      function renderQariList() {
+        const c = el("qariList");
+        if (!c) return;
+
+        c.innerHTML = QARIS.map(
+          (q, i) => `
+    <button class="qari-btn${
+      i === 0 ? " active" : ""
+    }" onclick="selectQari(${i},this)">
+      ${q.name.split(" ").slice(0, 2).join(" ")}
+    </button>`
+        ).join("");
+      }
+
+      function selectQari(i, btn) {
+        currentQariIdx = i;
+
+        document
+          .querySelectorAll(".qari-btn")
+          .forEach((b) => b.classList.remove("active"));
+
+        btn.classList.add("active");
+
+        if (currentSurahN) {
+          const wasPlaying = !audio.paused;
+
+          // restart surah dengan qari baru
+          playSurah(currentSurahN);
+
+          if (!wasPlaying) {
+            audio.pause();
+            isPlaying = false;
+            updatePlayerUI();
+          }
+        }
+
+        showToast(`Qari: ${QARIS[i].name}`);
+      }
+
+      function renderSurahList(list) {
+        const c = el("surahList");
+        if (!c) return;
+        if (!list.length) {
+          c.innerHTML =
+            '<div class="empty-state"><span class="empty-icon">🔍</span>Surah tidak ditemukan</div>';
+          return;
+        }
+        c.innerHTML = list
+          .map(
+            (s) => `
+    <div class="surah-item${
+      currentSurahN === s.n
+        ? isPlaying
+          ? " playing-surah"
+          : " active-surah"
+        : ""
+    }" id="si-${s.n}" onclick="playSurah(${s.n})">
+      <div class="surah-num">${s.n}</div>
+      <div class="surah-info">
+        <div class="surah-name">${s.en}</div>
+        <div class="surah-name-ar">${s.ar}</div>
+        <div class="surah-meta">Juz ${s.juz} • ${s.ayat} ayat</div>
+      </div>
+      <span class="surah-play-icon">${
+        currentSurahN === s.n && isPlaying ? "🔊" : "▶"
+      }</span>
+    </div>`
+          )
+          .join("");
+      }
+
+      function filterSurah() {
+        const q = el("surahSearch").value.toLowerCase();
+        let base =
+          surahJuzFilter === 0
+            ? SURAHS
+            : SURAHS.filter((s) => {
+                if (surahJuzFilter === 1) return s.juz === 1;
+                if (surahJuzFilter === 2) return s.juz === 2;
+                if (surahJuzFilter === 3) return s.juz >= 3 && s.juz <= 5;
+                if (surahJuzFilter === 4) return s.juz >= 6 && s.juz <= 10;
+                if (surahJuzFilter === 5) return s.juz >= 11 && s.juz <= 20;
+                if (surahJuzFilter === 6) return s.juz >= 21 && s.juz <= 30;
+                return true;
+              });
+        filteredSurahs = q
+          ? base.filter(
+              (s) =>
+                s.en.toLowerCase().includes(q) ||
+                s.ar.includes(q) ||
+                String(s.n).includes(q)
+            )
+          : base;
+        renderSurahList(filteredSurahs);
+      }
+      function filterSurahByJuz(f, btn) {
+        surahJuzFilter = f;
+        document
+          .querySelectorAll(".surah-filter-btns .filter-btn")
+          .forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        filterSurah();
+      }
+
+      function playSurah(n) {
+        if (currentSurahN === n && isPlaying) {
+          togglePlay();
+          return;
+        }
+
+        currentSurahN = n;
+        currentAyah = 1;
+
+        const s = SURAHS[n - 1];
+        totalAyah = s.ayat;
+
+        loadSurahInfo(n);
+        playNextAyah();
+      }
+
+      function playNextAyah() {
+        if (currentAyah > totalAyah) {
+          setText("playerStatus", "Selesai");
+          isPlaying = false;
+          updatePlayerUI();
+          return;
+        }
+
+        const url = getAyahUrl(
+          QARIS[currentQariIdx].id,
+          currentSurahN,
+          currentAyah
+        );
+
+        audio.src = url;
+        audio.load();
+        audio.playbackRate = audioSpeed;
+
+        audio
+          .play()
+          .then(() => {
+            isPlaying = true;
+            updatePlayerUI();
+            setText("playerStatus", `Memutar ayat ${currentAyah}`);
+          })
+          .catch(() => {
+            setText("playerStatus", "⚠️ Gagal memuat audio.");
+          });
+
+        currentAyah++;
+      }
+
+      function loadSurahInfo(n) {
+        const s = SURAHS[n - 1];
+
+        console.log("DATA SURAH:", s);
+
+        el("npSurah").textContent = `${n}. ${s.en}`;
+        el("npArabic").textContent = s.ar;
+        el("npMeta").textContent = `Juz ${s.juz} • ${s.ayat} Ayat • ${
+          QARIS[currentQariIdx]?.name || QARIS[0].name
+        }`;
+
+        el("npArt").textContent = getJuzEmoji(s.juz);
+
+        setText("playerStatus", "Memuat audio...");
+      }
+
+      function getJuzEmoji(juz) {
+        const em = [
+          "🌟",
+          "☽",
+          "✨",
+          "🌙",
+          "⭐",
+          "💫",
+          "🌠",
+          "✨",
+          "☽",
+          "🌟",
+          "🌙",
+          "✨",
+          "⭐",
+          "💫",
+          "🌠",
+          "🌟",
+          "☽",
+          "✨",
+          "🌙",
+          "⭐",
+          "💫",
+          "🌠",
+          "🌟",
+          "☽",
+          "✨",
+          "🌙",
+          "⭐",
+          "💫",
+          "🌠",
+          "🌟",
+        ];
+        return em[(juz - 1) % em.length];
+      }
+
+      function togglePlay() {
+        if (!currentSurahN) {
+          playSurah(1);
+          return;
+        }
+        if (audio.paused) {
+          audio
+            .play()
+            .then(() => {
+              isPlaying = true;
+              updatePlayerUI();
+            })
+            .catch(() => {});
+        } else {
+          audio.pause();
+          isPlaying = false;
+          updatePlayerUI();
+        }
+      }
+      function skipBack() {
+        audio.currentTime = Math.max(0, audio.currentTime - 10);
+      }
+      function skipFwd() {
+        audio.currentTime = Math.min(
+          audio.duration || 0,
+          audio.currentTime + 10
+        );
+      }
+      function prevSurah() {
+        if (!currentSurahN) return;
+        const idx = filteredSurahs.findIndex((s) => s.n === currentSurahN);
+        const prev =
+          filteredSurahs[idx - 1] || filteredSurahs[filteredSurahs.length - 1];
+        playSurah(prev.n);
+      }
+      function nextSurah() {
+        if (!currentSurahN) {
+          playSurah(1);
+          return;
+        }
+        const idx = filteredSurahs.findIndex((s) => s.n === currentSurahN);
+        const next = filteredSurahs[idx + 1] || filteredSurahs[0];
+        playSurah(next.n);
+      }
+      function setVolume(v) {
+        audio.volume = parseFloat(v);
+      }
+      function setSpeed(v, btn) {
+        audioSpeed = v;
+        audio.playbackRate = v;
+        document
+          .querySelectorAll('.speed-btn[onclick^="setSpeed"]')
+          .forEach((b) => b.classList.remove("active"));
+        if (btn) btn.classList.add("active");
+      }
+      function setMode(m, btn) {
+        playMode = m;
+        document
+          .querySelectorAll("#modeOnce,#modeLoop,#modeNext")
+          .forEach((b) => b.classList.remove("active"));
+        if (btn) btn.classList.add("active");
+      }
+      function seekAudio(e) {
+        if (!audio.duration) return;
+        const bar = el("playerProgBar");
+        const rect = bar.getBoundingClientRect();
+        const pct = Math.max(
+          0,
+          Math.min(1, (e.clientX - rect.left) / rect.width)
+        );
+        audio.currentTime = pct * audio.duration;
+      }
+
+      function initAudioEvents() {
+        if (!audio) return;
+        audio.addEventListener("timeupdate", () => {
+          if (!audio.duration) return;
+          const pct = (audio.currentTime / audio.duration) * 100;
+          setWidth("playerProgFill", pct);
+          el("playerProgThumb").style.left = pct + "%";
+          el("playerCurrent").textContent = fmtTime(audio.currentTime);
+        });
+        audio.addEventListener("loadedmetadata", () => {
+          el("playerDuration").textContent = fmtTime(audio.duration);
+          setText(
+            "playerStatus",
+            `▶ Memutar — ${SURAHS[currentSurahN - 1]?.en || ""}`
+          );
+        });
+        audio.addEventListener("play", () => {
+          isPlaying = true;
+          el("playBtn").textContent = "⏸";
+          el("audioVisualizer").classList.add("active");
+          el("nowPlaying").classList.add("playing-active");
+          updatePlayerUI();
+        });
+        audio.addEventListener("pause", () => {
+          isPlaying = false;
+          el("playBtn").textContent = "▶";
+          el("audioVisualizer").classList.remove("active");
+          el("nowPlaying").classList.remove("playing-active");
+          updatePlayerUI();
+        });
+        audio.addEventListener("ended", () => {
+          if (playMode === "loop") {
+            audio.currentTime = 0;
+            audio.play();
+          } else if (playMode === "next") {
+            nextSurah();
+          } else {
+            isPlaying = false;
+            updatePlayerUI();
+            setText("playerStatus", "✅ Selesai");
+          }
+        });
+        audio.addEventListener("error", () => {
+          setText(
+            "playerStatus",
+            "⚠️ Gagal memuat audio. Coba qari lain atau periksa koneksi."
+          );
+          isPlaying = false;
+          updatePlayerUI();
+        });
+        audio.addEventListener("waiting", () => {
+          setText("playerStatus", "⏳ Buffering...");
+        });
+        audio.addEventListener("canplay", () => {
+          if (currentSurahN) {
+            const s = SURAHS[currentSurahN - 1];
+            setText("playerStatus", `▶ Siap diputar — ${s.en} (${s.ar})`);
+          }
+        });
+      }
+      function updatePlayerUI() {
+        el("playBtn").textContent = isPlaying ? "⏸" : "▶";
+        renderSurahList(filteredSurahs);
+      }
+      function fmtTime(sec) {
+        if (!sec || isNaN(sec)) return "0:00";
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return `${m}:${String(s).padStart(2, "0")}`;
+      }
+
+      // ── HELPERS ──
+      function el(id) {
+        return document.getElementById(id);
+      }
+      function setText(id, val) {
+        const e = el(id);
+        if (e) e.textContent = val;
+      }
+      function setWidth(id, pct) {
+        const e = el(id);
+        if (e) e.style.width = Math.min(100, Math.max(0, pct)) + "%";
+      }
+      function parseTimeSec(str) {
+        const [h, m] = str.split(":").map(Number);
+        return h * 3600 + m * 60;
+      }
+      function fmt(n) {
+        return Math.round(n).toLocaleString("id-ID");
+      }
+      function lsGet(k, def) {
+        try {
+          const v = localStorage.getItem(k);
+          return v != null ? JSON.parse(v) : def;
+        } catch {
+          return def;
+        }
+      }
+      function lsSet(k, v) {
+        localStorage.setItem(k, JSON.stringify(v));
+      }
+      function todayKey() {
+        const d = new Date();
+        return `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+      }
+      function escHtml(s) {
+        return s
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/\n/g, "<br>");
+      }
+      function formatTanggal(d) {
+        return `${HARI_NAMA[d.getDay()]}, ${d.getDate()} ${
+          BULAN_NAMA[d.getMonth()]
+        } ${d.getFullYear()}`;
+      }
+      let toastTimer = null;
+      function showToast(msg) {
+        const t = el("toast");
+        t.textContent = msg;
+        t.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => t.classList.remove("show"), 2800);
+      }
+    </script>
+  </body>
+</html>
